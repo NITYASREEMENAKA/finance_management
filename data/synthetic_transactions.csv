@@ -1,0 +1,802 @@
+TransactionID,Date,Amount,Merchant,Description,Category
+242d656c-fc50-4656-b214-1aabfa3327b2,2025-08-12 16:21:26,3134.12,Jio Postpaid,Water tax,Utilities
+98c05db8-e894-4450-b6ad-0cb815d98e05,2025-12-16 09:10:52,1251.43,KFC,Weekend dinner,Food & Dining
+3526cc36-409f-4092-bbdb-cc002f3d3ddb,2025-12-14 21:40:17,1594.21,Hardware Store,Office commute,Other
+66c62a2c-89a8-41d5-b93b-0cd1760b8354,2025-09-25 11:22:45,999.0,Gym Membership,Monthly streaming subscription,Subscriptions
+e2dda110-10fb-49d3-a5ff-5544d848abf9,2025-09-22 06:54:06,3905.21,Nykaa,Electronics,Shopping
+c840c979-69e6-470a-99fd-dfb0e7af8712,2025-07-17 03:27:01,1673.75,Ola,Daily needs,Other
+df884dbe-833c-451b-bfb4-2bbe451664c3,2025-03-02 13:34:18,837.11,IndianOil,Diesel for car,Fuel
+adab9089-d365-4db0-aaa1-35bbd203c4b4,2025-11-21 22:20:12,199.0,Netflix,Fitness club fee,Subscriptions
+9fa5cee2-7ea0-4aca-8a54-947e55e4bfd6,2025-09-02 20:34:00,1320.37,Uber,Office commute,Other
+79316108-e87d-4438-a547-5daa334ef965,2025-03-24 10:18:09,933.68,Starbucks,Lunch order,Food & Dining
+b6125d36-83fc-49d0-be59-464dc7b31561,2025-09-18 20:49:00,9864.37,Amazon,Groceries online,Shopping
+5dea7105-9e6b-4f0d-9bf6-84b164fd3831,2025-04-26 07:47:49,5188.65,Reliance Digital,Electronics,Shopping
+f3dfc609-b72c-462d-900a-480a7181da4b,2026-02-15 11:41:53,1694.57,Shell,Fuel top-up,Fuel
+dc56f0cd-b5f9-478e-ad3f-095d8a034fb9,2026-01-09 20:16:58,4315.45,Flipkart,Groceries online,Shopping
+4e98f335-1636-41e0-a305-077026cd9e66,2026-01-07 20:18:12,1528.24,Reliance Digital,Electronics,Shopping
+fd80c7c6-4123-49ca-b5e9-997cbf937f10,2026-01-11 17:40:10,1464.08,Bharat Petroleum,Fuel top-up,Fuel
+edf46901-0ec1-4de5-827d-59e4d1b00771,2026-01-10 18:30:26,1363.5,Dominos,Coffee and snacks,Food & Dining
+faf24be0-8eb5-4394-b768-5fafbb664843,2025-04-02 08:39:50,794.46,Flipkart,Electronics,Shopping
+fd55d9f5-0c01-4f7e-9e06-4c44c46255c3,2025-04-18 18:13:21,454.39,Swiggy,Coffee and snacks,Food & Dining
+ff0e8b81-be21-46b9-99d1-b3d5af698b0a,2025-10-28 14:41:33,499.0,Netflix,Music app premium,Subscriptions
+8e2412b7-ac5d-4f6b-8d95-bb77cd6f80b2,2025-11-25 23:51:37,906.95,McDonalds,Fast food,Food & Dining
+515c87bc-ab9b-491d-b311-5774b7d31320,2026-02-12 23:52:42,1198.65,BookMyShow,Weekend movie,Entertainment
+e08113df-b29f-40bb-9f21-0fd082eb826b,2025-12-26 17:24:34,2406.73,Myntra,Home appliances,Shopping
+7d1e4b53-7666-494d-9808-e93c24bf54f8,2025-10-16 16:51:11,1071.53,Uber,Cab ride,Other
+7579abe3-1d61-4412-933b-4fa846f17dc3,2026-01-13 02:12:01,1889.72,INOX,Weekend movie,Entertainment
+bd46ec53-bbac-4b43-8e49-64f513c8595e,2025-09-18 11:26:26,202.61,Starbucks,Lunch order,Food & Dining
+6b5ed749-af79-48c7-87a5-8cafb3142756,2025-12-11 07:55:23,1456.11,Swiggy,Coffee and snacks,Food & Dining
+d926da1c-c663-49d2-8668-6b38a92287ab,2025-06-13 17:20:24,999.0,Amazon Prime,Fitness club fee,Subscriptions
+6d138eea-bcfb-47bb-b231-e968063bc39a,2025-05-28 23:35:11,573.92,KFC,Fast food,Food & Dining
+94f25e41-3ff1-4008-9315-24e02adcdf81,2025-05-27 14:32:30,1499.0,Gym Membership,Fitness club fee,Subscriptions
+94a78488-c0e9-49c4-987c-28816ad849cc,2025-07-13 23:35:57,1459.78,KFC,Coffee and snacks,Food & Dining
+6fcf14d8-721c-42f2-b3dd-8d06f5ed3198,2025-04-01 08:10:38,1697.83,Hardware Store,Misc repairs,Other
+f7d68de3-6a24-4c0a-af37-9ff40430162b,2026-01-20 15:07:12,3878.4,Gas Agency,Internet plan renewal,Utilities
+9db2f00b-339c-4dd9-8235-620d6579b7ef,2026-02-14 08:07:58,1509.15,INOX,Movie tickets,Entertainment
+33a83bc8-5a06-4819-8e59-0f84683c4cda,2025-08-18 05:34:34,461.13,Zomato,Lunch order,Food & Dining
+3f3a6c81-bf34-40d1-8e29-0af8033bb82d,2025-04-13 17:02:37,2157.34,HP Petrol Pump,Petrol refill,Fuel
+bcde1f02-db84-431c-a050-c77ac0e2740e,2025-10-03 22:51:43,1161.24,Uber,Medicines,Other
+2bf97732-738d-42bc-860b-4c0b2db57a1f,2025-11-08 00:00:24,1599.25,Hardware Store,Daily needs,Other
+0a888ce8-3faa-4d15-9e57-d7572b7a7d7b,2025-06-15 09:15:22,999.0,Gym Membership,Annual membership,Subscriptions
+13d7afda-bac7-4d45-8b65-f18d24f045f1,2025-09-17 09:30:51,3914.15,Amazon,Groceries online,Shopping
+a00c156b-36fc-4ea9-b67b-9a203dcb82b2,2025-06-13 03:13:08,2244.43,IndianOil,Petrol refill,Fuel
+2b90af7f-6865-476f-8788-b704172072b5,2025-07-07 01:02:02,1179.39,KFC,Coffee and snacks,Food & Dining
+93615c13-123a-4272-8380-e87066825ac6,2025-11-03 12:10:01,1991.15,Shell,Fuel top-up,Fuel
+c6b62ed4-c3cc-48cf-a0f4-9c74077ce011,2025-05-08 18:37:12,1059.77,Electricity Board,Cooking gas cylinder,Utilities
+a86e9ea5-0833-4ba2-b32c-ea44857c4562,2025-07-19 21:22:49,1486.04,KFC,Coffee and snacks,Food & Dining
+2f70b0a0-c5ef-44cf-9254-4f20c62cc421,2025-10-10 09:41:01,1612.94,IndianOil,Fuel top-up,Fuel
+41183387-49c1-46cf-bec1-21ddf72a41f4,2025-10-08 08:33:10,1467.88,Dominos,Dinner delivery,Food & Dining
+8e3c01de-f331-423b-bcce-6ab0a8e813b2,2025-06-21 21:25:27,6922.66,Reliance Digital,Cosmetics,Shopping
+5c574de9-72d8-4208-a07a-4e8caa444f88,2025-07-15 18:05:18,1324.41,Airtel Broadband,Water tax,Utilities
+44ac6830-d0f4-4256-8c7d-2c994870a80d,2025-10-26 00:37:08,8002.72,Nykaa,Groceries online,Shopping
+459c8a09-087b-47ca-b8d2-23d4b606559b,2025-11-28 09:09:14,7345.15,Nykaa,Clothing purchase,Shopping
+eeb29a3a-9786-48a6-9410-160acd6df834,2025-11-17 14:33:57,9839.24,Myntra,Cosmetics,Shopping
+5a977e97-6213-4681-996d-f7105a0078ce,2025-07-05 02:46:30,3824.69,Airtel Broadband,Internet plan renewal,Utilities
+0494d694-02ca-4b5b-9f56-1b4bbea827b8,2025-04-03 06:58:34,770.29,Swiggy,Fast food,Food & Dining
+cca232e5-38e6-40cb-a206-0747b1bc9725,2026-01-11 16:04:48,1159.03,Uber,Misc repairs,Other
+b5fd2c21-c096-4ad5-baba-9122946c7343,2025-12-27 12:53:20,169.03,Swiggy,Fast food,Food & Dining
+6c0d3c34-85ac-468d-b9de-a990b03791d3,2025-10-25 05:00:58,7405.18,Amazon,Groceries online,Shopping
+63937a56-4c45-42ab-815c-53eea0e1ad89,2025-09-28 19:47:00,6013.3,Reliance Digital,Home appliances,Shopping
+ef447330-c17e-409e-aa71-d1f629474a98,2025-07-15 20:59:22,605.28,Zomato,Dinner delivery,Food & Dining
+57c79f25-f121-405f-b548-d2f0d0936293,2025-03-05 13:03:49,1390.19,Shell,Petrol refill,Fuel
+9a5bd3c6-932a-4583-8b84-1635e2832965,2025-11-11 22:55:42,5069.83,Amazon,Clothing purchase,Shopping
+f2d8904c-9795-4c06-8df8-c641332f5b13,2026-02-03 23:18:14,499.0,Gym Membership,Annual membership,Subscriptions
+f3b05eaa-2070-48ed-b821-672661032ce1,2025-12-23 05:12:30,1266.28,Amazon,Clothing purchase,Shopping
+9c904977-60ce-41eb-9344-63b2224736c6,2025-08-02 07:12:41,415.22,Starbucks,Coffee and snacks,Food & Dining
+5600b45d-ce65-451d-882c-04c18f50a15e,2025-04-24 13:33:13,1499.0,Spotify,Music app premium,Subscriptions
+ac703f4d-4891-48c0-8246-ddd8866b11f3,2025-05-22 22:26:47,1958.34,Airtel Broadband,Water tax,Utilities
+c93ec141-39ca-4082-91ab-4f6cdda3b248,2025-10-27 20:23:11,9298.11,Reliance Digital,Groceries online,Shopping
+22ff3058-a791-4753-9ce3-b5a91b41f1ce,2025-04-29 10:13:47,674.61,Bharat Petroleum,Fuel top-up,Fuel
+b1402f2b-fe97-41cd-b88a-40cb69b49ead,2025-09-04 08:35:19,628.47,INOX,Movie tickets,Entertainment
+072c1a46-d634-4ca6-adbc-80dcadc32b94,2026-01-10 16:55:34,1266.9,BookMyShow,Movie tickets,Entertainment
+97210bcd-5bd9-4e46-b85b-c235984b1c8f,2025-07-28 04:47:35,999.0,Amazon Prime,Music app premium,Subscriptions
+4ad3fa6c-a872-4521-9b55-3403d5e0eda2,2025-04-30 22:51:08,1450.56,Starbucks,Fast food,Food & Dining
+b7b85861-5b38-4eb7-b777-5d5405120708,2025-12-03 22:45:24,1243.99,KFC,Lunch order,Food & Dining
+b9ef6023-761d-45f6-a764-3895327dad86,2025-11-08 18:27:17,2595.18,Bharat Petroleum,Petrol refill,Fuel
+4fb9fbd4-ef78-461d-9d8a-e61e3c84c5d5,2026-01-26 03:09:21,462.48,Ola,Daily needs,Other
+5934a298-0fcf-4635-9849-427310dd5194,2025-10-13 11:03:20,523.18,INOX,Concert pass,Entertainment
+91b23924-e70d-432d-a791-d4624f18e2d8,2025-07-30 22:29:50,1540.47,Airtel Broadband,Cooking gas cylinder,Utilities
+f1b2efb7-b0f6-4136-8fbf-a4ab0d5b4a8d,2025-10-29 05:59:01,230.61,McDonalds,Lunch order,Food & Dining
+ca2d4da6-2146-4820-a1fc-98f1d91bcb98,2025-08-13 22:07:18,1879.4,Bharat Petroleum,Fuel top-up,Fuel
+09285997-70c5-47e1-8589-65f5603795d0,2025-07-03 07:36:01,1112.51,BookMyShow,Weekend movie,Entertainment
+9c828183-ebef-4557-b7cd-fde5b5baaeac,2025-07-09 12:49:04,745.19,Swiggy,Coffee and snacks,Food & Dining
+f0098ec7-ba29-412e-9a7a-67ffb156f54b,2025-09-14 14:00:12,5585.39,Flipkart,Cosmetics,Shopping
+854b1247-3f4d-4f61-80b9-38bc12ae020a,2025-09-28 08:27:51,1144.04,PVR Cinemas,Movie tickets,Entertainment
+00aa3f10-f569-4e28-a329-52eb29d86a81,2025-12-17 00:26:58,2506.4,HP Petrol Pump,Petrol refill,Fuel
+19ff7738-c925-48a2-a452-4bfe34a81244,2025-12-19 01:21:47,1864.17,BookMyShow,Movie tickets,Entertainment
+30858f85-2ad0-4223-a8a7-380eaec8d7e4,2026-01-19 00:07:17,520.37,Uber,Office commute,Other
+f045e945-dfc4-41be-a05d-580277df1130,2025-04-27 15:35:22,762.08,Reliance Digital,Home appliances,Shopping
+c1a893a9-fb9f-4ab5-a8d5-8f0704125b9b,2025-10-29 06:39:40,1557.67,IndianOil,Diesel for car,Fuel
+5a4247fa-63f9-419a-b162-ff0327520547,2025-08-24 00:28:35,962.07,McDonalds,Coffee and snacks,Food & Dining
+83e1e458-db1a-4aed-9bb1-2639ad045319,2025-05-01 03:39:26,3280.95,Jio Postpaid,Monthly electricity bill,Utilities
+a8b18851-db55-4804-8435-a0551e0aeb2a,2025-10-31 22:32:33,199.0,Amazon Prime,Annual membership,Subscriptions
+40bc5e4f-d61e-4e1e-b7fd-173625825f00,2025-09-12 21:16:23,8369.96,Reliance Digital,Electronics,Shopping
+2dab38e5-cb50-4aa1-8dbf-36d3863bda4e,2025-12-21 10:09:56,889.97,Swiggy,Coffee and snacks,Food & Dining
+a75231b6-f948-4b0a-8647-f7f18f7567e8,2025-08-06 13:04:51,252.09,Starbucks,Weekend dinner,Food & Dining
+c6d6feca-618d-43a5-b379-3fba4d30ddb0,2025-12-23 03:31:37,793.37,Gas Agency,Mobile bill,Utilities
+8a555c6a-ccc5-451a-9ad6-1ccb51b58eff,2025-08-22 18:21:08,1416.89,INOX,Concert pass,Entertainment
+f4fbf5bd-ee62-4582-b4ed-d0cf83d63aa2,2025-12-19 22:07:29,1126.96,Zomato,Lunch order,Food & Dining
+bbdd2c73-a595-4a25-a0f5-4d10f8e4e502,2025-08-05 20:51:16,990.69,Dominos,Lunch order,Food & Dining
+4d484706-2e84-4440-bb95-e154301a395c,2025-09-05 03:35:42,2661.42,Electricity Board,Cooking gas cylinder,Utilities
+40601833-9111-4cd4-a90d-3035efcd5216,2025-07-08 20:02:39,1041.5,Dominos,Dinner delivery,Food & Dining
+062d12d7-84f9-4f79-bf25-d739740ca717,2025-07-16 16:39:05,8445.37,Nykaa,Groceries online,Shopping
+f1d91da9-c290-45ee-9e8a-fffde1f7e027,2025-08-29 10:20:01,988.11,McDonalds,Fast food,Food & Dining
+6c44c5d3-30fa-4eff-b42a-ac35d854808d,2025-11-15 22:58:37,1127.72,IndianOil,Petrol refill,Fuel
+0cbe4bf2-6071-4124-8c6c-7116b4fc8eb1,2025-04-04 22:19:53,640.69,KFC,Lunch order,Food & Dining
+6c8dd78e-9729-41b7-bb7c-251156c2a57f,2025-03-12 08:26:22,3305.63,Airtel Broadband,Mobile bill,Utilities
+c9e3b103-2a87-4722-9a1c-392b76969d86,2025-12-10 11:50:07,1970.74,Myntra,Home appliances,Shopping
+54a768f7-c7c3-4b15-b54f-2af01ae519f3,2025-03-14 04:53:44,534.65,Gas Agency,Monthly electricity bill,Utilities
+a9e59cea-82d8-4a5d-b772-9f3a8dda8952,2026-02-06 13:32:39,6821.36,Myntra,Electronics,Shopping
+86634afa-89f8-47a8-9c10-f0ccdfe356c7,2025-07-24 07:02:07,2534.71,Flipkart,Home appliances,Shopping
+081ed2db-ba47-4f96-93fb-41f090cb7306,2026-02-14 22:04:45,1172.86,IndianOil,Diesel for car,Fuel
+34b2c2af-f276-47e2-842c-badfadf01d8d,2025-08-10 11:31:06,9090.98,Amazon,Cosmetics,Shopping
+026a408f-ce29-4b70-be20-f683c8c671f3,2025-12-07 05:09:05,972.55,Reliance Digital,Home appliances,Shopping
+5fbff11d-b8cd-41df-bb07-8323e0bb5627,2025-06-30 22:15:00,1744.34,Nykaa,Electronics,Shopping
+a24b15c0-b189-4236-b36f-f32ed746637a,2025-05-17 06:56:11,439.54,Local Vendor,Daily needs,Other
+2a90a2a9-b2e8-4c37-85f9-57a29e49b47a,2025-03-29 10:29:28,130.68,Ola,Medicines,Other
+696911ee-7ad0-465d-a06e-5d9222411627,2025-07-24 09:05:36,1670.53,PVR Cinemas,Movie tickets,Entertainment
+c4066fb8-ca74-4ef1-b2e5-98b62d33b371,2025-08-15 06:45:56,7014.52,Amazon,Groceries online,Shopping
+e4ead427-11ab-4dff-9ce9-8e686955c2df,2025-08-27 19:30:05,1459.9,BookMyShow,Concert pass,Entertainment
+45db57c0-3f2c-467f-9153-5c3e56c67afa,2025-02-23 01:30:45,1448.07,Gas Agency,Mobile bill,Utilities
+4a7db2c9-6dfd-415a-83d5-c9f0db127125,2025-04-26 07:12:42,1754.19,Hardware Store,Daily needs,Other
+823a9864-610e-4a7b-a58e-9c58a5049697,2025-07-12 02:59:19,1252.84,Bharat Petroleum,Diesel for car,Fuel
+c02e2926-4e1a-4d64-8a3d-9c5d96b7937d,2025-03-20 19:39:49,2226.76,Bharat Petroleum,Diesel for car,Fuel
+25dfca40-31d1-4a84-9957-ec0bf75a8cf3,2025-08-19 15:21:26,1385.87,McDonalds,Fast food,Food & Dining
+bf05f4d9-b430-4dbd-8ee7-fc16f94ee37b,2025-11-04 16:31:40,499.0,Gym Membership,Fitness club fee,Subscriptions
+f822043a-b7dc-47c3-b0ea-c35cd8fc00cf,2025-06-08 07:27:13,1251.22,Pharmacy,Daily needs,Other
+10c33800-fc14-4709-a935-6e1aad4f7a32,2025-11-29 06:09:47,661.92,McDonalds,Coffee and snacks,Food & Dining
+280412da-61f6-45ae-8e00-cb7b2e51f93c,2026-01-30 00:57:21,3896.36,Electricity Board,Monthly electricity bill,Utilities
+4333c722-22ff-4590-aae6-91817d6a6ccb,2025-11-22 06:40:07,1735.05,INOX,Movie tickets,Entertainment
+e0e85e2e-1db8-4707-bac3-e4b7bf3557c5,2025-05-10 22:36:19,9143.27,Flipkart,Clothing purchase,Shopping
+03f80ac9-85ed-4cae-a95d-eb813e11f597,2025-06-15 22:33:01,2126.78,IndianOil,Petrol refill,Fuel
+df6636b2-896b-4fd2-90d6-acf8b9420405,2025-05-29 01:50:17,1352.92,KFC,Dinner delivery,Food & Dining
+8df9407b-4a40-4b6d-ba6c-dfd48857f7d0,2025-10-02 10:42:38,478.1,Zomato,Lunch order,Food & Dining
+920924d3-8658-47f7-8486-609310b1a068,2025-12-04 20:41:22,848.56,PVR Cinemas,Concert pass,Entertainment
+7c4785de-bd97-4713-a6df-219d4f849ed4,2025-10-08 16:20:40,1605.68,INOX,Concert pass,Entertainment
+b77208e2-d2e3-4972-b4ca-18fab79e7235,2025-05-10 15:46:57,199.0,Amazon Prime,Fitness club fee,Subscriptions
+feca778e-9bb1-4204-83b4-5af2672c8012,2025-09-09 20:18:12,3209.13,Water Authority,Internet plan renewal,Utilities
+fbfb6d3e-eb33-407f-b1d7-f8905e3d3b79,2025-12-18 18:36:36,3192.43,Electricity Board,Cooking gas cylinder,Utilities
+6acd9bc6-3cad-470a-b892-744611e6445d,2025-10-15 13:24:43,2043.13,Bharat Petroleum,Diesel for car,Fuel
+b7019f9d-f96f-4e28-a947-597bd88d5682,2025-06-16 00:35:15,565.46,Swiggy,Coffee and snacks,Food & Dining
+a48500ad-7c4e-49d1-8cd4-c27c09754ab0,2025-10-12 06:53:22,1868.11,Electricity Board,Mobile bill,Utilities
+b14d7d75-3a2b-4a11-bc58-ff7d4b25e78b,2025-09-07 04:57:59,2229.25,IndianOil,Diesel for car,Fuel
+0b0e1bda-4f8e-4d5e-b2af-4185856fceab,2025-06-17 13:25:43,1072.94,BookMyShow,Concert pass,Entertainment
+5a32abb8-5ba8-415b-b015-dca635465f9e,2026-01-13 17:26:46,1440.34,Hardware Store,Office commute,Other
+e86f6f73-5572-4d4e-84f6-20988ba59632,2025-11-21 13:59:47,1513.98,Bharat Petroleum,Diesel for car,Fuel
+eceb6b9d-50f9-4be6-af2f-17c00af1be5b,2026-02-12 19:38:59,152.21,Zomato,Lunch order,Food & Dining
+f0594c45-ceeb-48e4-885c-de3118f88f87,2025-11-15 21:55:51,1973.84,BookMyShow,Movie tickets,Entertainment
+49cef5f0-8af8-4d8d-810e-bf849f232fa1,2025-11-08 16:41:58,189.88,Local Vendor,Office commute,Other
+f3ad99ec-441f-45e1-bc9e-1ec4d39ec0eb,2026-01-21 11:42:20,1499.0,Hotstar,Annual membership,Subscriptions
+14fbb786-52c5-495c-8b2d-30fa6b789f2b,2025-05-03 17:34:28,916.99,Swiggy,Fast food,Food & Dining
+5db8a800-53a9-4c60-b0bb-03cc5cb34852,2025-04-18 19:32:10,212.3,KFC,Coffee and snacks,Food & Dining
+391c6540-7698-49ed-9bfc-09d7efe52f3c,2025-03-23 07:19:44,2177.59,Jio Postpaid,Monthly electricity bill,Utilities
+12604557-8d0f-4444-97d4-2c5a7068ffe2,2025-03-02 19:36:21,999.0,Hotstar,Annual membership,Subscriptions
+de913d88-b9a5-421e-8ce5-59f6dbaf0d37,2025-07-06 19:09:45,8473.97,Amazon,Clothing purchase,Shopping
+a25726e5-ae85-42cf-bf12-837ff591e241,2026-02-18 18:34:35,2419.65,IndianOil,Fuel top-up,Fuel
+06710bf6-1c71-4f1c-b19a-ecffbb265907,2026-01-30 13:37:40,1997.07,INOX,Weekend movie,Entertainment
+48af4be3-5f80-413a-bfbf-225dcf453cbd,2025-11-13 10:34:14,1193.68,McDonalds,Weekend dinner,Food & Dining
+3aafc3b2-3b68-4932-8580-e11a3f6871bf,2026-02-14 18:12:23,5835.65,Flipkart,Cosmetics,Shopping
+45242498-2442-45f5-adb6-2e7007828a6b,2026-02-03 17:06:36,387.96,Hardware Store,Daily needs,Other
+f03234eb-8f6f-45f4-be34-e9991c2e4a30,2025-04-08 11:17:58,1097.31,Starbucks,Fast food,Food & Dining
+dfab7347-de72-4f50-ae03-9b79769260b8,2025-05-09 04:45:10,6877.4,Amazon,Groceries online,Shopping
+ad617205-f14f-4c81-99cb-01fa0fa4519a,2026-02-13 16:26:47,1797.89,Bharat Petroleum,Diesel for car,Fuel
+a28edb7d-80b4-44d9-9df4-e76d7d392d3d,2026-02-05 20:57:07,525.02,Dominos,Coffee and snacks,Food & Dining
+0e5a1b56-570e-4ed1-910f-634e038be628,2025-11-03 06:40:56,3774.93,Reliance Digital,Home appliances,Shopping
+e8abba16-d380-4520-87e8-e880cb2049e3,2025-04-29 15:55:10,7988.54,Myntra,Electronics,Shopping
+71195a26-82b0-40e2-ab42-15131396737f,2025-04-11 08:30:37,2677.5,Airtel Broadband,Cooking gas cylinder,Utilities
+2106b124-6812-4861-a90f-a1d7a899c6a2,2026-01-20 08:58:17,776.41,Jio Postpaid,Mobile bill,Utilities
+33c3a366-21ad-452f-9dba-761f73649710,2025-11-03 06:53:03,2769.62,Water Authority,Water tax,Utilities
+38a41269-a3f2-4a7f-9150-6ac0aff925cb,2025-05-04 22:18:31,1848.46,Pharmacy,Cab ride,Other
+085bc9ff-d1a1-4e1f-ba2f-8031ffdf07b9,2025-07-05 07:40:25,486.87,Zomato,Coffee and snacks,Food & Dining
+5359071f-80d2-4e5b-92e4-9ecdad245dcc,2025-03-08 10:04:01,1499.0,Hotstar,Monthly streaming subscription,Subscriptions
+d340c84d-eef6-4e33-a392-da15e9d5947e,2025-10-12 02:53:42,2514.61,Airtel Broadband,Water tax,Utilities
+075e4952-789e-43d3-a94a-5aed37b6f70f,2025-05-21 18:40:45,891.66,Dominos,Dinner delivery,Food & Dining
+d490f3d4-c62e-4c9e-a064-55bc0009df11,2025-04-25 21:27:02,3485.81,Reliance Digital,Groceries online,Shopping
+f5cd59e1-40a7-4972-8c78-47924ac3dcfc,2025-05-12 19:54:11,531.73,Nykaa,Home appliances,Shopping
+76aa2b73-58cb-4c24-bc89-6d737d13427e,2025-03-24 05:24:23,1881.57,Uber,Medicines,Other
+054b6bc0-dfdc-415d-a3ec-afcbf1be724a,2025-06-15 06:03:39,3361.79,Airtel Broadband,Water tax,Utilities
+132f0653-61ab-4aea-9438-216e36870cc5,2025-06-22 01:22:12,2794.14,Reliance Digital,Groceries online,Shopping
+6b509d24-bd34-4fae-8aff-a313816f5e76,2025-11-04 17:06:35,1229.86,Shell,Fuel top-up,Fuel
+5f32a332-af6d-41c7-9a16-f420b46c840c,2026-02-12 21:07:11,1862.63,Bharat Petroleum,Petrol refill,Fuel
+4eb3f509-e56b-4574-b411-cd652fd4bd12,2025-04-03 06:19:16,1302.22,Hardware Store,Cab ride,Other
+00629d52-e165-4e99-a94b-6307f6f1a068,2025-03-17 04:14:35,199.0,Hotstar,Fitness club fee,Subscriptions
+0c56b4c5-94d3-4959-860b-da83f005b8c3,2025-11-22 11:34:18,597.45,Shell,Fuel top-up,Fuel
+aa45c4cb-1ce7-4a33-b613-a9d2da663a70,2025-07-27 16:00:30,578.51,Flipkart,Groceries online,Shopping
+4d47c546-e7ce-4fa3-9879-f1253cea06a6,2025-10-06 10:49:28,458.25,Ola,Cab ride,Other
+210b682b-af7d-485f-95db-cc0b68b14244,2026-01-04 18:20:11,999.0,Gym Membership,Music app premium,Subscriptions
+9bb2560b-ca6b-47f5-b94d-a95d76b6757b,2025-12-28 10:51:01,5246.49,Flipkart,Cosmetics,Shopping
+627c33f1-ee71-49c8-853d-58e41c88de69,2025-06-23 07:40:34,1252.72,Starbucks,Fast food,Food & Dining
+bbd10859-3fcb-4147-8bcd-9bd50bb32f4d,2025-03-30 20:47:04,3818.34,Airtel Broadband,Water tax,Utilities
+4f4fe369-eb0f-45d9-96f2-77916ad7fe7f,2025-08-15 09:56:51,9990.11,Reliance Digital,Electronics,Shopping
+295f4164-c184-49b0-a325-c9cd95932dbf,2025-08-14 10:08:32,610.88,IndianOil,Fuel top-up,Fuel
+61bc9e30-9826-422e-a376-cac75a59fc23,2025-09-29 09:19:42,6338.52,Myntra,Cosmetics,Shopping
+4bb184ac-8125-4a24-8c79-85473a844c36,2025-06-08 21:55:40,2357.44,Gas Agency,Mobile bill,Utilities
+f628c81d-e18c-48d5-a188-fa4f4d84ebc2,2025-05-27 17:54:28,2074.28,IndianOil,Fuel top-up,Fuel
+50edeef0-1428-4981-a20a-29f8ee42e983,2025-06-20 15:42:24,603.07,IndianOil,Petrol refill,Fuel
+d473afe5-e1fc-4414-b988-130c58c6731d,2026-01-16 20:18:07,1925.29,Bharat Petroleum,Fuel top-up,Fuel
+8528c047-9151-4b53-acdc-4563ecccc0be,2025-11-19 01:38:33,476.55,Uber,Cab ride,Other
+ce6d9c58-9d3f-499e-ba28-9e33fdc3e642,2025-03-17 09:54:53,2132.26,Flipkart,Electronics,Shopping
+567b3c46-9e45-4c75-b1c8-0a098b12aa58,2025-07-01 04:22:55,308.1,Local Vendor,Daily needs,Other
+70e31b95-e41c-44f5-ae6e-3975720aa999,2025-11-14 02:00:34,816.77,McDonalds,Dinner delivery,Food & Dining
+8d5f0d21-2146-480a-84fd-e3bdb00318f7,2025-06-17 05:51:50,499.0,Gym Membership,Monthly streaming subscription,Subscriptions
+c37996b5-1322-414d-ab5e-438a00b47ed4,2025-04-24 00:37:08,2482.63,Airtel Broadband,Internet plan renewal,Utilities
+c2d6de12-1e70-482e-b079-c4c9e1aef843,2025-09-25 16:45:19,1669.38,BookMyShow,Concert pass,Entertainment
+2e25a895-08b7-4e64-a6df-ba193eed7776,2025-06-01 01:06:24,478.14,INOX,Weekend movie,Entertainment
+8120aeff-c904-4bcc-86b4-6a5c79830bb8,2025-12-21 06:12:58,2630.64,Water Authority,Cooking gas cylinder,Utilities
+e6c32bf0-ef92-4ff0-b566-0b46cffc434b,2025-12-06 16:15:56,769.6,Swiggy,Dinner delivery,Food & Dining
+1bcb8b80-09fd-4a29-9556-43c194a79416,2025-05-20 17:09:08,499.0,Netflix,Annual membership,Subscriptions
+934e8555-929b-43ba-9ced-ff9d74887f7f,2025-10-21 22:54:41,1124.06,Dominos,Weekend dinner,Food & Dining
+27bdac5b-420f-421c-b6dd-93a5f1821bdd,2025-08-16 02:56:35,422.27,Dominos,Dinner delivery,Food & Dining
+248d47f4-6cd4-4f63-9ed7-445e526ef85b,2025-04-06 17:22:00,545.59,McDonalds,Fast food,Food & Dining
+85bb0a7d-f20b-4538-90c2-da96373eea24,2025-10-17 04:54:29,999.0,Netflix,Monthly streaming subscription,Subscriptions
+fca36758-cec1-4424-9098-429b660317c2,2025-10-24 07:34:10,554.4,Swiggy,Dinner delivery,Food & Dining
+e73a6d5b-0727-4f30-825a-2ae51c7da682,2025-03-08 01:57:20,2461.93,HP Petrol Pump,Diesel for car,Fuel
+946cee56-d501-463b-8414-9c0e00879c6f,2025-02-25 17:41:47,608.79,Uber,Medicines,Other
+80bf17aa-17d8-4769-9814-2d6e3adffccb,2025-05-29 19:53:24,1276.15,Dominos,Lunch order,Food & Dining
+2adb6970-b702-42f6-810e-ed60a45ece37,2026-02-21 16:24:33,499.0,Hotstar,Annual membership,Subscriptions
+3a41e4eb-5e18-48d1-a4d7-64157bc47a9c,2025-11-16 13:37:44,1577.03,Electricity Board,Cooking gas cylinder,Utilities
+db978f6c-927f-4276-b43c-4dd63e8dbb8a,2026-02-19 12:36:31,2655.67,Jio Postpaid,Cooking gas cylinder,Utilities
+a76ad46d-0a78-4d2a-843b-37e07011cad7,2025-10-11 03:31:29,570.26,Airtel Broadband,Internet plan renewal,Utilities
+f1f983a0-2081-4698-9c8d-2332ad45df8c,2025-05-15 18:46:30,997.96,Dominos,Fast food,Food & Dining
+8354751e-a37c-43d4-a36a-dd9ebeacc2fb,2025-05-27 07:03:57,419.78,McDonalds,Weekend dinner,Food & Dining
+c3ab5ee1-2287-4d1e-8f9a-d7974a932030,2025-09-02 08:52:08,3955.49,Water Authority,Monthly electricity bill,Utilities
+8d8b8212-aeb8-4712-9e97-6db290115ba5,2025-07-23 04:26:31,697.29,Starbucks,Weekend dinner,Food & Dining
+9553c983-3657-4a3e-ac6d-2557599de1db,2025-06-27 07:30:36,999.0,Netflix,Music app premium,Subscriptions
+9ce2cba9-e0a4-4505-9293-05712551dd3e,2025-11-22 16:07:34,1499.0,Amazon Prime,Music app premium,Subscriptions
+b87f247f-c36d-4a40-b668-0dd094755b18,2025-04-16 12:03:57,715.47,Jio Postpaid,Monthly electricity bill,Utilities
+c73d9c6f-509e-42e0-8ba4-ea6c5ddb646f,2025-03-31 15:22:16,1664.58,BookMyShow,Movie tickets,Entertainment
+1f2a2954-2db5-44fd-a319-3b408cf2468a,2025-03-04 03:30:15,1015.92,Starbucks,Dinner delivery,Food & Dining
+75aee266-19ca-4e48-a13d-20e8c84b37bb,2025-05-04 22:08:22,1412.74,Starbucks,Coffee and snacks,Food & Dining
+0c673bf6-7579-4f8b-a889-49a9cb7a293e,2025-07-17 11:18:58,1118.56,McDonalds,Lunch order,Food & Dining
+5b3ef06f-dbfb-48fe-8e3e-ef67c8b36395,2025-12-28 01:33:28,783.91,KFC,Lunch order,Food & Dining
+1138c8e9-11e8-4f0d-ace3-6e23c85e74b6,2025-05-01 21:05:21,242.8,Hardware Store,Daily needs,Other
+683a90f4-f164-4505-b828-b49b3da4d0ac,2025-07-19 10:30:34,1876.81,BookMyShow,Weekend movie,Entertainment
+279e869f-8cf5-4277-8f73-e395f1eaf298,2025-07-22 11:17:38,582.21,Uber,Misc repairs,Other
+113d32d4-8e5d-49a0-ad02-e37a8bfde547,2026-02-16 21:58:11,1758.15,Uber,Medicines,Other
+1741086e-b8ae-4dfe-b43c-a4f401191481,2025-06-16 13:15:30,5115.45,Flipkart,Home appliances,Shopping
+d29cacb7-ae4b-45ec-91aa-337bb398b939,2025-12-20 12:43:49,434.99,BookMyShow,Concert pass,Entertainment
+d3da22a9-af85-4808-b06e-6d21e4942a0b,2025-03-16 07:01:24,432.18,Swiggy,Coffee and snacks,Food & Dining
+2cc18c70-69c9-4e2b-a55d-1cef019a4ddb,2025-03-14 12:40:06,3169.08,Gas Agency,Mobile bill,Utilities
+c562b70b-528d-4018-a20f-830ebf3a6220,2025-08-02 10:57:01,215.02,Swiggy,Coffee and snacks,Food & Dining
+b029946b-6c78-4604-99b9-fc034bdde590,2025-12-16 15:43:45,1422.08,BookMyShow,Concert pass,Entertainment
+d165e79a-201a-44c8-a71d-d73395c7a014,2025-04-30 11:39:22,753.88,Zomato,Lunch order,Food & Dining
+29834608-5480-47f3-b72a-0ce152991e37,2025-05-31 23:50:31,6367.99,Reliance Digital,Home appliances,Shopping
+dde7a10d-a3c1-4526-b3cd-6cfa8fe92d12,2025-09-25 21:37:48,578.88,BookMyShow,Weekend movie,Entertainment
+220a65cc-8c23-410d-bc7c-97cd5158a1ba,2025-08-03 08:21:02,2813.54,Gas Agency,Monthly electricity bill,Utilities
+bbd3890e-3389-4d77-b897-af10594cf924,2025-12-30 09:09:39,2473.51,Bharat Petroleum,Fuel top-up,Fuel
+1903b878-1844-4795-9e43-8a472700bbf6,2026-01-15 17:55:30,891.15,Starbucks,Coffee and snacks,Food & Dining
+8f0a115d-4c66-4b5a-a7fd-53bd2d0bd1d9,2025-08-15 01:59:14,302.57,Starbucks,Fast food,Food & Dining
+57852bf0-0978-4693-9801-e31a65a94fd7,2025-11-27 06:47:14,672.07,PVR Cinemas,Weekend movie,Entertainment
+b63371e4-6cb5-4e60-af82-4acd6a3cc29a,2025-04-05 19:24:33,2918.73,Amazon,Groceries online,Shopping
+ff15c9d3-95c8-4ccf-8a55-780be3c39190,2025-06-12 11:38:00,321.29,Ola,Daily needs,Other
+74a48c40-f121-47bc-a5bd-13cd2e09f2cc,2026-02-09 22:14:12,796.73,Myntra,Cosmetics,Shopping
+d47c0a44-11dd-4946-88fe-5b15a951c722,2025-03-08 20:39:02,2165.55,Bharat Petroleum,Petrol refill,Fuel
+d4c1bbbe-ef7a-4cad-beb7-9db2f9b47386,2025-09-15 23:13:02,2032.38,Jio Postpaid,Cooking gas cylinder,Utilities
+d143f667-6b19-47ae-8425-cbe59ae268a3,2025-05-20 18:23:19,1343.54,Airtel Broadband,Internet plan renewal,Utilities
+d1c5cf0b-c4ba-4fbd-950b-e923e5ef6d78,2025-11-28 09:42:48,440.14,KFC,Coffee and snacks,Food & Dining
+c60635bc-f1cf-42d4-9d65-c18e0cecaa19,2025-12-12 00:31:08,1499.44,McDonalds,Weekend dinner,Food & Dining
+634e2899-cf5a-449d-99a0-2933f456052a,2025-04-12 19:28:28,1235.96,BookMyShow,Movie tickets,Entertainment
+50d28fa3-5524-45c2-81f8-c14d72ad14f8,2025-08-08 22:12:50,976.02,Dominos,Weekend dinner,Food & Dining
+4de72abc-71c6-4e60-8758-150cc5af4116,2025-10-20 07:17:37,1016.26,Bharat Petroleum,Fuel top-up,Fuel
+7c85df89-2f39-42c5-9022-1abdc6cabe97,2025-10-17 11:58:42,1754.11,Pharmacy,Office commute,Other
+77355944-fd70-4ddb-8335-efc725496ce7,2025-04-26 22:34:50,2031.1,IndianOil,Diesel for car,Fuel
+6cdaf8b6-1ec2-4d89-a493-2a9f112034ab,2025-08-12 19:38:08,421.16,Starbucks,Weekend dinner,Food & Dining
+953a6173-47eb-4067-9f7e-405993f3ab51,2026-01-05 20:04:11,1050.82,Electricity Board,Mobile bill,Utilities
+785f030a-af46-4c3f-aa91-e1e59035e8af,2025-11-08 22:22:01,1009.32,Bharat Petroleum,Fuel top-up,Fuel
+9797a447-4389-4c09-a8f8-6f675803521d,2025-07-22 09:06:33,546.75,BookMyShow,Weekend movie,Entertainment
+79ff19b1-b066-4ba6-a3f3-82e4b622143a,2025-10-26 12:02:46,1318.89,INOX,Concert pass,Entertainment
+fc692c26-c097-4700-8a13-2dbacd3a8779,2025-09-29 11:33:37,1897.46,PVR Cinemas,Concert pass,Entertainment
+e6ebc8f7-715d-48ae-8bf9-f0f1a4062f1e,2025-12-15 11:09:52,1604.2,Airtel Broadband,Cooking gas cylinder,Utilities
+3213b14f-bb73-477d-940e-eacb1d473175,2025-05-12 02:33:23,5123.9,Myntra,Electronics,Shopping
+075e1365-deeb-4568-97dc-df02de2a7fc1,2025-05-08 22:29:31,406.58,Dominos,Weekend dinner,Food & Dining
+315667c7-23fd-48f4-b61c-393ae3119c4c,2025-11-26 13:03:30,999.0,Spotify,Monthly streaming subscription,Subscriptions
+e81a6e79-d2cf-4abf-a946-f63d0b2902b7,2025-12-04 20:59:35,1705.68,Nykaa,Electronics,Shopping
+a96368c9-b094-46a9-b54d-b5b0611a394d,2026-02-18 16:26:13,1447.05,McDonalds,Weekend dinner,Food & Dining
+deee3ed5-0829-49cf-be6d-ea3dc09db935,2025-05-11 15:31:30,853.93,Dominos,Fast food,Food & Dining
+363f3395-ec69-4c78-8ea1-0ddd2c25f803,2025-12-02 23:50:28,780.1,Airtel Broadband,Monthly electricity bill,Utilities
+73b7071e-8c7b-4983-9501-4310e3515c21,2025-11-04 10:33:50,2372.46,Shell,Fuel top-up,Fuel
+b8847c5c-d44a-4d35-af6a-f0afc995d189,2025-09-16 16:39:51,4450.15,Myntra,Electronics,Shopping
+e97380c8-a221-4c72-8f74-79d0597619ec,2026-01-08 14:45:18,6828.29,Nykaa,Home appliances,Shopping
+3432b9d0-dcec-4c7c-b400-78fba97a959b,2026-02-12 01:37:12,887.54,Swiggy,Dinner delivery,Food & Dining
+ead4ca56-d082-4e93-baa5-e62793e65154,2025-04-07 07:08:19,747.21,Local Vendor,Cab ride,Other
+a35d2e66-1765-4cd1-a28c-9473e9877e36,2025-09-19 00:04:29,301.15,KFC,Coffee and snacks,Food & Dining
+99008cd9-9547-4147-b2de-91ebfa4d4e60,2025-06-24 23:52:04,382.14,Zomato,Weekend dinner,Food & Dining
+a1b5cc9c-53f2-4a97-a12d-1d5588f1c557,2025-10-02 23:51:53,3985.6,Jio Postpaid,Cooking gas cylinder,Utilities
+84646c1f-995e-41da-9f97-96847f783732,2025-12-08 16:31:22,1499.0,Netflix,Annual membership,Subscriptions
+3b70c343-0c0b-4fc9-9ff4-390ce83dad30,2025-07-29 13:47:31,504.33,Starbucks,Lunch order,Food & Dining
+98c51d00-0d85-4968-8c4c-178048a27bda,2025-11-03 10:06:24,1696.34,Water Authority,Internet plan renewal,Utilities
+c1fa6c8a-e2e5-4986-9d8d-1b9336a4955e,2025-02-23 20:53:06,9959.05,Nykaa,Cosmetics,Shopping
+cb878710-73de-4862-9f3e-a87d9e69da0c,2025-04-21 05:40:04,1499.0,Amazon Prime,Annual membership,Subscriptions
+84d54ba5-d95d-45f2-9ab3-f72e52fd3997,2025-08-31 07:23:33,1899.35,Shell,Petrol refill,Fuel
+c7a68fe8-a471-4062-b5e8-f8a183dfd94d,2025-08-18 13:15:02,987.96,Pharmacy,Misc repairs,Other
+7984037a-5425-4816-ac58-49a0b55f1d6a,2025-02-28 08:28:16,3611.17,Flipkart,Home appliances,Shopping
+56abb14d-3446-4750-a66c-867df6809b58,2025-09-17 02:09:34,821.5,Dominos,Dinner delivery,Food & Dining
+f1c9072b-d418-4273-9798-2ac7c64b05bf,2025-04-29 18:51:36,499.0,Netflix,Music app premium,Subscriptions
+cc478ce2-52eb-46b3-8749-953319450bc4,2025-03-04 03:04:30,1282.43,Swiggy,Weekend dinner,Food & Dining
+26e372bd-1b72-4917-9af9-6e35284f093d,2025-12-11 14:31:05,1499.0,Gym Membership,Monthly streaming subscription,Subscriptions
+fdbac6fd-06ac-4a1a-94e3-2e94e99557de,2025-08-16 20:15:25,8661.92,Amazon,Clothing purchase,Shopping
+af195fc8-2203-4dc8-b39c-99db0c4aa710,2025-11-13 03:08:58,1046.39,BookMyShow,Movie tickets,Entertainment
+92246bb1-fc0d-48bd-a265-6fbe27317580,2025-06-17 23:39:47,930.84,KFC,Coffee and snacks,Food & Dining
+c554cd6f-73b1-402d-9059-b180a38cc16a,2025-03-25 08:12:27,8022.58,Reliance Digital,Groceries online,Shopping
+0b840af0-78b0-489a-abe9-9fb0a5031388,2025-06-18 21:45:12,1100.06,Flipkart,Cosmetics,Shopping
+276dcccd-c500-4336-8264-0dcafc633856,2025-04-26 21:36:47,913.37,BookMyShow,Movie tickets,Entertainment
+780ba2ea-fbd1-4f43-b991-1f658ebd614a,2026-01-22 21:44:02,351.84,McDonalds,Fast food,Food & Dining
+7137609f-6af8-4029-b799-148954227a20,2026-01-30 21:42:30,3704.53,Gas Agency,Mobile bill,Utilities
+009dc029-49a5-401e-a953-e8c1f1d8eb4e,2025-04-04 21:59:39,1597.82,Uber,Cab ride,Other
+c579f0d3-47c7-4942-a256-f0dfae573237,2025-11-08 14:44:21,731.51,Gas Agency,Mobile bill,Utilities
+50dd545c-a7ac-4df6-8876-10c5343fece1,2025-11-21 20:23:03,662.13,McDonalds,Weekend dinner,Food & Dining
+a958ebff-f01f-4f5d-87b7-c2879b49fa44,2025-06-08 02:49:12,1711.67,INOX,Weekend movie,Entertainment
+242cb85c-ebf7-4cf3-a02a-d93ec895c740,2025-12-31 14:46:23,934.0,BookMyShow,Concert pass,Entertainment
+21566135-b443-49b9-ba42-5aeaff2ac454,2026-02-09 05:46:44,1467.35,Airtel Broadband,Monthly electricity bill,Utilities
+2a2a94c4-4e6f-4c51-9fc9-c5a2efd13874,2025-11-18 11:41:05,1292.68,Dominos,Fast food,Food & Dining
+0377d5ee-e6d2-4fbf-8f61-446c0f323716,2025-09-04 05:18:27,5601.59,Amazon,Home appliances,Shopping
+157409e3-d7de-4467-8913-342c106dea2b,2026-02-16 04:29:17,9504.42,Myntra,Clothing purchase,Shopping
+9b051b1b-134e-49d1-ac62-44e4e28a35ab,2025-06-18 05:25:30,3792.68,Airtel Broadband,Monthly electricity bill,Utilities
+dd58b4bf-1afe-4975-a3fc-a8da85313398,2025-07-30 07:02:51,7163.43,Myntra,Home appliances,Shopping
+b4953f36-d0ea-457a-80f7-c3ccd10c3fee,2025-07-04 16:03:14,5686.71,Myntra,Groceries online,Shopping
+5d536bad-d1f2-4ad3-91e9-29435a8d920b,2025-08-14 19:08:49,2590.01,Airtel Broadband,Cooking gas cylinder,Utilities
+84e4f452-341c-47fd-9fc8-0869c2b0c35a,2025-03-15 19:07:41,316.42,KFC,Fast food,Food & Dining
+e95f1223-0c4a-4b7c-91d0-d98396589fcd,2025-09-11 19:24:41,2992.52,Nykaa,Electronics,Shopping
+e42b42b8-f8c5-439c-a08d-a179b16c7061,2025-04-02 11:53:45,984.62,Starbucks,Fast food,Food & Dining
+714b68c6-3eb3-44ea-86b3-06fcd64639e3,2026-02-09 00:27:40,1331.35,INOX,Movie tickets,Entertainment
+ef4490fc-91e7-4412-86fe-5539b7406a6d,2025-06-07 00:31:51,1499.0,Amazon Prime,Music app premium,Subscriptions
+f9eddc5e-ac35-409e-ba79-9a9f3c11d4e1,2025-10-13 00:00:19,1135.98,Uber,Medicines,Other
+81ed633d-b0bd-47ad-95db-61f6049b801e,2025-12-26 18:41:11,688.63,McDonalds,Dinner delivery,Food & Dining
+019f1f80-76eb-479b-ae05-0c503113e6ee,2025-05-23 14:06:37,1102.36,Starbucks,Weekend dinner,Food & Dining
+7dc718a0-6eab-4229-a94f-5f097bc76bbc,2025-04-28 05:12:11,632.84,Dominos,Coffee and snacks,Food & Dining
+43545113-cba8-4d88-9345-9caa8578743c,2025-12-19 10:07:51,200.96,Local Vendor,Daily needs,Other
+9663b883-d5eb-4761-96b0-96c7efb58dc7,2025-12-07 00:42:36,870.02,KFC,Weekend dinner,Food & Dining
+512a0152-9cb5-4b80-9dbf-56ba01f36c70,2025-12-07 16:55:14,1888.45,Water Authority,Internet plan renewal,Utilities
+b3cf4f34-9d5f-46aa-bf97-df57dd0d4343,2025-03-27 01:43:21,3570.57,Water Authority,Internet plan renewal,Utilities
+eeca75f0-c75c-4831-9f7b-6a3a0d5be77c,2025-02-25 02:26:25,1045.25,KFC,Coffee and snacks,Food & Dining
+2b406cce-a34a-46f1-820b-9efa9a6fc4fc,2025-10-16 01:56:50,606.22,Zomato,Fast food,Food & Dining
+ba51648c-41d9-4994-8a53-72dc14a73a88,2025-08-29 07:42:55,199.0,Amazon Prime,Fitness club fee,Subscriptions
+a9ffd77e-d0bb-4188-85b8-520da6ad6b1f,2025-12-05 00:59:57,1047.49,Nykaa,Clothing purchase,Shopping
+8843ff65-1425-49cb-b587-b4ffd94d306c,2025-09-16 02:25:26,8288.47,Nykaa,Cosmetics,Shopping
+1b53482c-8d58-438c-997b-55c8bdeeab64,2025-09-12 02:30:28,2541.9,Gas Agency,Monthly electricity bill,Utilities
+5b20a437-f802-4aeb-9277-48018b157afc,2025-11-18 08:19:46,96.85,Local Vendor,Office commute,Other
+7ebf9891-2725-4151-a593-aade4166ed2e,2025-09-10 04:17:16,3995.42,Gas Agency,Water tax,Utilities
+b32dafb2-af42-4d61-bf40-5a24dc4227aa,2025-07-18 07:55:36,944.45,Starbucks,Fast food,Food & Dining
+5f0e645c-0c2d-4d17-96a6-c855f4599665,2025-03-05 07:01:48,1081.47,Bharat Petroleum,Diesel for car,Fuel
+e6cee9d1-e4e4-4ae6-b11a-9bea70fb7b58,2025-03-14 09:28:08,666.68,Myntra,Groceries online,Shopping
+b97bb738-68b3-4ffc-a0ea-4a6fe873e68c,2026-02-15 23:49:53,393.91,KFC,Fast food,Food & Dining
+181f584e-bf64-4736-902c-1e357a4f8106,2026-01-29 22:34:21,8731.68,Myntra,Groceries online,Shopping
+bd175e9e-79bd-436e-82f2-62934c09f15e,2025-09-05 17:20:13,4499.23,Nykaa,Groceries online,Shopping
+0cd44841-7a9b-48e5-addd-b1e0c489a4cc,2025-10-15 15:33:17,1700.81,INOX,Concert pass,Entertainment
+d36d6638-3992-47cc-8dfe-3679e15559f0,2026-01-22 08:11:37,3254.58,Water Authority,Water tax,Utilities
+1813cc79-1da0-4ec4-85e3-fe39847e24fe,2025-07-13 05:45:50,446.02,Starbucks,Coffee and snacks,Food & Dining
+09e9c1a3-b035-4e85-b3ae-6dd391958945,2025-04-06 15:15:43,433.29,Starbucks,Weekend dinner,Food & Dining
+03c56cb5-b13a-420d-b5a1-bd63ceae76c7,2025-09-30 16:23:49,227.06,McDonalds,Coffee and snacks,Food & Dining
+13cdd85d-4d47-4f46-94fd-eac36b296e3b,2025-07-17 06:33:43,1331.26,PVR Cinemas,Weekend movie,Entertainment
+6a4c90b5-b748-45b6-bbac-1d7ebdd5e549,2025-10-07 23:00:27,999.0,Spotify,Monthly streaming subscription,Subscriptions
+61a93020-e85a-4512-90e3-e6e120c9f38f,2025-11-30 08:31:09,1006.72,Airtel Broadband,Mobile bill,Utilities
+8eb7479e-47c8-4a59-a33b-1c4468f78f67,2026-02-06 01:18:38,1044.66,Airtel Broadband,Water tax,Utilities
+77ec169f-3d28-46f3-a669-43651b2e5227,2025-12-14 13:06:47,499.0,Netflix,Monthly streaming subscription,Subscriptions
+34d8a709-79ea-492d-9f8b-36dd02b183e2,2026-01-05 18:43:04,3729.36,Jio Postpaid,Internet plan renewal,Utilities
+b0de2c1c-0b62-4051-9035-9e34ca7e321c,2025-04-22 06:05:54,452.67,Zomato,Fast food,Food & Dining
+ce2679e2-7f8d-4869-b02f-d0e834a133d2,2025-08-21 01:12:14,1713.94,Bharat Petroleum,Petrol refill,Fuel
+1dd388a2-bd50-4406-9058-0468dc59054d,2025-07-18 19:29:20,3754.01,Reliance Digital,Cosmetics,Shopping
+13ac3227-d695-4e4e-a340-74bc39b2e868,2025-08-27 10:58:23,1433.87,Amazon,Home appliances,Shopping
+93abf2de-2fa0-4924-a9e3-e0635cb9c495,2025-11-26 15:50:15,987.79,BookMyShow,Movie tickets,Entertainment
+524c8dd7-1511-425d-94bd-fef4ceeb0803,2025-09-24 19:54:29,1372.7,BookMyShow,Movie tickets,Entertainment
+f4d2f021-3727-4052-8b20-897b6b355cc9,2025-04-08 00:21:01,850.57,BookMyShow,Movie tickets,Entertainment
+14efe538-5ed2-4e53-85c8-ecf5aea6cf84,2025-05-09 08:34:07,806.13,PVR Cinemas,Concert pass,Entertainment
+4eb32d66-0dee-41f8-82ac-bdab89833386,2025-12-06 03:15:08,464.67,Zomato,Dinner delivery,Food & Dining
+e6128fe2-a4c6-46d5-8df2-e5ee285aef6d,2025-11-14 04:48:59,959.57,Ola,Medicines,Other
+81417ac3-3dee-4258-a712-1e680b17c851,2025-12-13 18:15:41,344.65,Zomato,Fast food,Food & Dining
+be64396e-7a08-4040-8c4d-a0dd2be91d9c,2025-05-24 08:20:20,3074.82,Water Authority,Water tax,Utilities
+273ea387-4ba6-4eb9-8dd6-4468d233492b,2025-07-04 18:45:16,225.64,Uber,Daily needs,Other
+7d1bcd37-b5b9-4c4d-aaa3-dca3f526d56b,2025-09-16 23:39:57,2274.34,Gas Agency,Water tax,Utilities
+bf99dfdf-bcbb-49dd-b3cd-a6bd77534300,2025-10-18 11:14:42,710.92,KFC,Fast food,Food & Dining
+f6849592-f74c-4ea1-92ae-5372b166f3cf,2025-07-21 19:36:26,856.87,Zomato,Dinner delivery,Food & Dining
+008a21c3-7dde-434c-a1e4-23c1072accc9,2025-12-18 05:36:02,1616.05,BookMyShow,Concert pass,Entertainment
+0a4db192-ef9c-47a9-b055-1c13a3d3ee60,2025-07-07 14:08:43,1220.02,KFC,Weekend dinner,Food & Dining
+964801c2-21b5-4520-8b80-9f0ebef9a7a5,2025-05-19 15:46:05,850.5,Dominos,Weekend dinner,Food & Dining
+89c7f973-c314-488e-aa37-e1979706e5e0,2026-02-17 11:01:25,1431.82,Pharmacy,Cab ride,Other
+9c0b2811-5ab3-40c8-b248-3ea8f7aeddb9,2025-05-18 07:48:05,249.49,McDonalds,Lunch order,Food & Dining
+aa6ec30a-85cd-48b7-ae7f-f5837b7bea31,2025-11-21 21:51:03,1077.49,INOX,Movie tickets,Entertainment
+2fabb2ea-96f3-4a2e-a3ae-72a42d6064ee,2025-09-07 03:43:31,2682.6,Reliance Digital,Clothing purchase,Shopping
+836e0bfc-f77c-412e-a6c9-2e4619a2c894,2025-11-03 23:07:09,6377.67,Myntra,Electronics,Shopping
+943f16d0-84ed-4a9c-ac46-b6ee59be0e32,2025-06-13 23:08:53,1449.98,Zomato,Coffee and snacks,Food & Dining
+bc70bde4-6dd2-4ca9-9aae-0195331ab611,2025-08-25 19:38:56,3532.32,Water Authority,Mobile bill,Utilities
+2aac61d7-f918-4fab-b97b-843b918c6b41,2026-01-18 09:35:57,1418.0,Zomato,Dinner delivery,Food & Dining
+6d500067-e55b-474c-b8b6-0d854f918572,2025-11-28 19:00:44,3379.7,Jio Postpaid,Mobile bill,Utilities
+35822791-7207-4719-bd19-475ba3afb4ca,2025-05-16 21:53:45,6385.91,Myntra,Electronics,Shopping
+75823ef7-67ba-4e53-a73f-cba6a3597681,2025-05-21 04:49:08,277.5,McDonalds,Fast food,Food & Dining
+592184e4-03e9-4174-81ef-15226ceca9f9,2025-11-28 14:51:57,686.9,Amazon,Electronics,Shopping
+4a43316c-7e38-4b3c-85c7-81a14cfdb107,2025-07-30 08:41:20,3203.12,Reliance Digital,Groceries online,Shopping
+13de3948-bd23-4e49-89fa-913c23dacda6,2025-04-18 23:09:17,1176.07,INOX,Weekend movie,Entertainment
+ea56a7c5-ef46-44d3-aaa9-4e41dd54cae0,2025-12-25 07:01:59,354.24,PVR Cinemas,Movie tickets,Entertainment
+eb846275-eee0-41b7-bbc2-19dca4b4dad9,2025-02-28 16:16:58,2151.56,Electricity Board,Water tax,Utilities
+7b0b3efd-1e96-4dea-a26f-045f027efc7b,2025-07-19 03:01:15,1135.03,PVR Cinemas,Weekend movie,Entertainment
+5254bb2b-69eb-4feb-9d90-f7a34dc865d3,2026-01-01 10:11:06,1215.14,McDonalds,Weekend dinner,Food & Dining
+d2c3e5dc-121a-4e8c-bad1-8ec96cc4d11b,2025-11-23 10:10:54,2435.46,Gas Agency,Internet plan renewal,Utilities
+0d190f3a-a565-4ffe-bef8-af3c30f59dfa,2025-10-20 23:12:13,1170.01,Starbucks,Lunch order,Food & Dining
+02e6735f-4f18-4210-b5fe-8c7b1e4715ed,2025-03-21 04:03:05,1220.03,Zomato,Fast food,Food & Dining
+1101d834-a8b7-4676-a7a3-154c9e589491,2025-11-23 12:14:37,3218.3,Electricity Board,Monthly electricity bill,Utilities
+7c397d83-520f-4c0a-b143-b097bf0fd733,2025-12-04 19:04:25,989.65,Bharat Petroleum,Diesel for car,Fuel
+e8701a31-74e9-4d4b-a4a4-d5697b268522,2025-04-18 05:37:20,2306.32,Myntra,Groceries online,Shopping
+99147166-63bd-4666-ac8f-c16c3b164de8,2025-08-30 21:26:56,570.22,PVR Cinemas,Weekend movie,Entertainment
+c2fc23fc-0389-4a53-a02f-3c0dc6252d44,2025-07-01 17:38:30,1467.93,Reliance Digital,Clothing purchase,Shopping
+b5856670-0ad2-478d-94f9-5188496816b2,2025-06-20 18:49:54,636.73,HP Petrol Pump,Diesel for car,Fuel
+e34dbcb3-4055-456c-84b4-aa162b757815,2025-10-23 01:10:52,7638.3,Flipkart,Cosmetics,Shopping
+7b4f703d-ad49-4aac-9556-576d4d1dc51c,2025-10-05 18:20:22,3883.88,Flipkart,Groceries online,Shopping
+915ad2f6-5fc7-4064-b1e5-88ac03103279,2025-03-21 02:57:55,5527.06,Nykaa,Home appliances,Shopping
+98a72e46-cfea-4658-b813-70f4a2300720,2025-03-29 07:04:12,8204.68,Reliance Digital,Clothing purchase,Shopping
+2034cfd4-c54f-4657-ad81-ab8af46d3500,2025-04-10 14:23:57,1449.05,Dominos,Fast food,Food & Dining
+748e4f83-09d0-4ef3-b8cd-ab8f04bdc5ac,2026-01-22 01:02:17,3259.06,Water Authority,Cooking gas cylinder,Utilities
+c3b1bc54-0b4b-4d65-8a71-d65289b2bb8c,2025-03-22 08:19:16,644.27,Nykaa,Clothing purchase,Shopping
+2919c46d-416c-469a-83da-48e1cde04b7c,2025-10-03 08:34:30,5809.05,Reliance Digital,Home appliances,Shopping
+ec6c94c9-d607-4694-9fba-1393170955b8,2025-09-16 20:39:18,2473.51,Water Authority,Water tax,Utilities
+872d5df0-a7a7-460c-ac8e-eb5933b2b06f,2025-08-20 18:08:43,1034.34,BookMyShow,Movie tickets,Entertainment
+64552d25-11b4-41d0-9e3b-2ba0e4c094ee,2025-04-15 23:23:54,1014.97,Jio Postpaid,Internet plan renewal,Utilities
+822f2244-1d12-4d1b-96a7-5deab4e7dea3,2025-08-30 07:24:11,1280.04,Starbucks,Weekend dinner,Food & Dining
+46d310d7-55d7-441c-b6a2-0ed5396b82ba,2026-02-12 05:31:48,7823.93,Amazon,Cosmetics,Shopping
+42549f1f-4afe-4b1f-b29b-2465541b9afd,2026-01-02 05:55:01,1565.28,Hardware Store,Office commute,Other
+f963b5c2-0341-40f0-b0f1-e8ac4e34f03a,2025-05-17 13:49:02,3181.0,Nykaa,Electronics,Shopping
+7eaffb22-a49b-41de-b077-9ce268dacbe0,2025-07-03 04:37:06,308.62,BookMyShow,Weekend movie,Entertainment
+16b6b10e-cb90-4535-b07d-38ebdbd85b00,2025-08-22 06:41:12,576.73,Local Vendor,Medicines,Other
+63875b3f-b7a5-4a1f-b0cf-fe33ac796d16,2025-09-23 03:20:45,3278.12,Reliance Digital,Clothing purchase,Shopping
+f1512fa9-c433-4125-aed5-0419ee14b0fc,2025-12-15 23:02:01,499.0,Hotstar,Fitness club fee,Subscriptions
+7ba281f1-cd0d-4d1d-b19d-621694ab6dad,2025-12-16 03:50:07,906.78,Swiggy,Weekend dinner,Food & Dining
+2cdb6ea6-fdd1-4e25-9ca4-9272274980bb,2025-08-07 19:11:29,570.52,McDonalds,Fast food,Food & Dining
+a736c7f9-dd78-4304-8602-8f74a1417699,2025-09-24 10:00:20,624.64,Dominos,Coffee and snacks,Food & Dining
+db17f6c4-2db3-422a-9ace-6377c572c2e2,2026-02-08 10:36:30,499.0,Netflix,Fitness club fee,Subscriptions
+65a32ce4-86dd-4215-9514-7251a68b33b8,2025-03-03 20:02:08,3744.81,Jio Postpaid,Monthly electricity bill,Utilities
+27ef0feb-3317-44e7-aa0d-7b8b3f6ad84e,2025-06-25 22:27:18,796.63,Jio Postpaid,Water tax,Utilities
+150ddec9-81f7-4e0d-8b1a-bf15518f80a0,2025-06-06 17:27:22,1171.99,Airtel Broadband,Internet plan renewal,Utilities
+cda94177-ec8b-4ae3-b6c3-ff431d494499,2025-04-07 00:34:30,499.0,Spotify,Annual membership,Subscriptions
+9946ccfd-90f8-488b-8666-864599864471,2025-03-01 02:12:50,3480.23,Water Authority,Cooking gas cylinder,Utilities
+31d1b290-f451-45c6-b626-45f8ffff8662,2025-09-14 04:14:27,4171.04,Amazon,Cosmetics,Shopping
+f7c72f2f-bf36-4376-b998-adbb110b31c2,2025-08-20 20:46:12,4953.99,Flipkart,Groceries online,Shopping
+67029bae-44bc-414c-894f-77e422baf1f7,2025-08-10 13:23:20,821.56,Zomato,Coffee and snacks,Food & Dining
+aa51fef8-571b-4c00-8fb8-01f6ddc28f6b,2025-05-27 00:58:55,1802.28,Gas Agency,Monthly electricity bill,Utilities
+9220c8ee-bee3-4806-9ffe-ed8c22132107,2025-08-19 19:59:35,1906.57,PVR Cinemas,Movie tickets,Entertainment
+711f0d63-b539-439b-87d2-eb3e21436980,2025-05-01 23:14:17,1791.16,Bharat Petroleum,Petrol refill,Fuel
+be3feafe-dbc6-4cc2-8465-bc2b3f0e616b,2025-07-24 12:56:51,1216.46,Bharat Petroleum,Petrol refill,Fuel
+30a647f2-e726-421d-9fbd-42e510d28ec3,2025-05-21 06:48:02,185.1,Swiggy,Dinner delivery,Food & Dining
+8fbd5c0b-4960-4f94-af2e-72a186f0148e,2025-06-06 19:47:20,978.65,Local Vendor,Misc repairs,Other
+c2842704-27d5-4384-8063-5460b9e45bf2,2025-06-19 15:03:17,433.31,Hardware Store,Misc repairs,Other
+6d59dcdf-78f2-4ec3-88c4-9340cb725c58,2025-11-05 16:27:41,920.02,PVR Cinemas,Concert pass,Entertainment
+70def63a-2928-4f4b-a937-41b22ec5b065,2025-10-28 10:28:48,5671.32,Reliance Digital,Home appliances,Shopping
+0ae8120a-8c7e-46c7-9e2c-4fffe3bbfc94,2025-04-13 07:23:41,499.0,Gym Membership,Annual membership,Subscriptions
+1e7c8365-d305-4736-a3f1-5f8104c111dc,2026-02-09 21:07:31,2327.34,Gas Agency,Mobile bill,Utilities
+6d27abe7-8bbb-46d1-9304-005fa5ec2e0c,2026-01-19 18:40:45,1532.08,BookMyShow,Movie tickets,Entertainment
+16983732-f49d-4085-b6bd-8dccb787e071,2025-07-29 12:29:04,170.53,Zomato,Lunch order,Food & Dining
+04dcdab9-6b11-4c06-98d5-aab79064fd21,2025-06-05 09:51:59,1884.2,Myntra,Clothing purchase,Shopping
+f0c5e057-77de-42f3-9905-bc00f013d80f,2025-09-18 03:50:33,307.0,Zomato,Lunch order,Food & Dining
+213102b0-6d16-4cab-a770-705998e321b5,2025-06-04 09:08:01,1278.1,Shell,Petrol refill,Fuel
+517efe17-ad06-4fa6-ae6e-f0cbd910c4ca,2025-08-10 10:30:18,4736.52,Amazon,Electronics,Shopping
+74e817a0-651f-4d49-a8d6-8b12e0dc6672,2025-04-27 00:12:40,362.9,KFC,Dinner delivery,Food & Dining
+10588d9e-5dd4-47d4-aa12-430e1edd47f8,2026-02-18 06:29:10,370.45,PVR Cinemas,Weekend movie,Entertainment
+c84e1805-8b6b-4d09-9785-96d183daea69,2025-09-11 00:35:35,184.55,Starbucks,Dinner delivery,Food & Dining
+65075114-4d93-4957-9198-cc326d664516,2025-12-24 23:10:07,199.0,Hotstar,Monthly streaming subscription,Subscriptions
+b285d8d2-41cc-49b0-842b-48156ebbdd3d,2025-03-01 09:45:14,9571.14,Amazon,Groceries online,Shopping
+5890b940-448e-4712-9e01-abf6353e4ed3,2025-02-27 06:44:14,7441.77,Flipkart,Electronics,Shopping
+23327df0-1b56-48fe-8684-085bd49de4df,2026-02-15 01:08:00,7593.86,Flipkart,Cosmetics,Shopping
+aaf85e61-ffcd-46f3-8b2b-d590976c034f,2025-08-29 07:20:36,2326.12,Shell,Diesel for car,Fuel
+5cda7700-af9a-4dc4-a826-734e10cb3eb7,2025-08-31 23:40:11,1423.95,KFC,Fast food,Food & Dining
+c09dc098-dd59-4283-97ac-25ad0df56da7,2025-03-02 22:39:25,1265.16,Zomato,Coffee and snacks,Food & Dining
+b635f93c-4aef-4a85-89d1-5d1c1be1bb0b,2025-10-05 08:56:39,999.0,Amazon Prime,Monthly streaming subscription,Subscriptions
+c1f5f738-41f2-4d6a-be45-f857d366345f,2025-11-26 20:52:53,1492.85,Swiggy,Coffee and snacks,Food & Dining
+c907114b-3a14-440a-b1b0-01d196f49c42,2025-04-14 01:48:59,1184.61,PVR Cinemas,Weekend movie,Entertainment
+a41a9078-20a4-4daf-960c-e05ab1b8c076,2025-12-08 00:54:51,1570.98,Airtel Broadband,Mobile bill,Utilities
+7f5f7a66-4fe8-47fd-a738-8d8db63e4d82,2025-03-28 08:34:20,3629.06,Nykaa,Electronics,Shopping
+c850f98d-78d5-43fb-99a7-c1f04aa5a0fe,2025-03-16 10:10:13,3062.02,Water Authority,Monthly electricity bill,Utilities
+c799879a-0bbb-48bd-939c-3397b69c3c84,2025-03-02 16:37:20,6375.58,Myntra,Cosmetics,Shopping
+48e1b0d9-1d96-42fc-8839-e8d61050b55d,2025-10-11 04:30:10,725.46,Jio Postpaid,Water tax,Utilities
+f29198e5-88b3-4f95-b17d-20f82b6e420c,2025-10-03 10:07:52,1436.51,KFC,Lunch order,Food & Dining
+87437e72-6abc-4618-a6d0-c2fd15712745,2025-06-26 15:47:33,499.0,Amazon Prime,Annual membership,Subscriptions
+124efd60-d33a-4698-a775-7e66c07adb66,2025-11-27 00:48:36,9648.62,Amazon,Clothing purchase,Shopping
+a0d5de71-69f3-4551-988d-8e29ef23c930,2025-04-24 13:33:46,9662.67,Reliance Digital,Cosmetics,Shopping
+7176edd0-fc73-4bee-b334-e88b7fb52193,2025-11-29 21:53:11,1679.58,PVR Cinemas,Movie tickets,Entertainment
+e0efe5cc-fa02-48eb-b323-09d92e6d97d7,2025-06-29 09:13:33,696.3,McDonalds,Lunch order,Food & Dining
+ccad229f-4d37-4726-a620-185fff96f248,2025-09-10 12:43:00,2636.13,Jio Postpaid,Internet plan renewal,Utilities
+f673ff38-2fb0-4cdd-9c14-80bc411b8281,2025-04-01 00:33:00,499.0,Spotify,Music app premium,Subscriptions
+08cb33be-256d-48a2-8528-4f65595007d4,2025-11-25 01:35:51,1553.59,Water Authority,Water tax,Utilities
+d051389f-adc8-47ba-b707-203eead18d87,2025-04-18 19:30:08,499.0,Hotstar,Monthly streaming subscription,Subscriptions
+8b52f198-cb8d-4e21-ab94-18a93cea3dba,2025-08-04 15:33:28,1297.42,BookMyShow,Weekend movie,Entertainment
+62865074-6b00-4d24-9a15-72c727812062,2026-02-09 15:17:30,636.32,HP Petrol Pump,Petrol refill,Fuel
+4482cfdc-9a97-47e6-baf7-c1c4a4767875,2025-12-30 01:39:19,2242.97,Water Authority,Cooking gas cylinder,Utilities
+2e205c17-6c4b-4b47-bf38-b61b481ef6ac,2025-03-10 14:32:29,880.31,Starbucks,Dinner delivery,Food & Dining
+5c4e7908-23b4-407f-be2f-353e1eae9cfd,2025-06-03 18:54:50,3824.51,Electricity Board,Cooking gas cylinder,Utilities
+2ac1f69a-4626-42fc-9390-1f6918906b61,2025-11-20 05:57:33,199.0,Spotify,Music app premium,Subscriptions
+9f4a21bc-6d3a-48ab-a500-265b43430360,2026-01-30 23:45:50,733.49,Nykaa,Clothing purchase,Shopping
+ee184a7e-8eeb-41ad-a373-34be26dbf25f,2025-08-27 07:00:22,643.89,PVR Cinemas,Concert pass,Entertainment
+b474cb79-e4f8-4ea0-87a9-4ca522115e94,2025-06-03 04:36:36,1083.99,BookMyShow,Concert pass,Entertainment
+62ddf0c6-7ddc-4cc9-bebc-03ac585f9a30,2025-10-19 16:35:11,267.66,Zomato,Fast food,Food & Dining
+28c8e6aa-06e6-44c2-88dc-860697fe45d5,2025-03-20 08:42:52,1776.63,IndianOil,Petrol refill,Fuel
+10e24527-801f-4bba-8367-7f5266a69655,2025-11-25 00:28:20,1983.13,BookMyShow,Movie tickets,Entertainment
+e81f1819-fa42-4275-916c-c17fa9301178,2025-12-25 00:30:31,869.68,Pharmacy,Daily needs,Other
+5ebd1d4c-50ec-49e6-9401-f3c702c5d0d9,2025-04-07 11:35:35,3459.63,Airtel Broadband,Water tax,Utilities
+eba4b6e6-dd1f-4662-ab67-929b2e4e382d,2025-03-03 12:28:12,2264.65,Nykaa,Home appliances,Shopping
+feca3746-c018-4acc-bfdc-0be9b66908f0,2025-04-27 03:49:05,6819.32,Myntra,Home appliances,Shopping
+6a680ff0-1ac7-446c-b6e1-6f38a11b84bb,2025-03-17 13:33:50,417.3,KFC,Coffee and snacks,Food & Dining
+55eedd3d-4853-4383-98e5-f1b2be52a5b5,2026-02-18 09:08:03,1056.1,Swiggy,Weekend dinner,Food & Dining
+bb3cf3a5-ee86-4722-a648-2bd8ef2e8207,2025-06-04 16:25:14,2612.64,Gas Agency,Cooking gas cylinder,Utilities
+59b0d004-2025-482b-bc6d-ad62ac8dc139,2025-04-08 16:13:18,1226.62,BookMyShow,Movie tickets,Entertainment
+21d24e2e-f71e-4bb0-95e4-b89975f7993d,2025-03-14 23:17:06,1056.77,McDonalds,Lunch order,Food & Dining
+5f290c52-1bb2-4c95-ade0-5891c75748f6,2025-04-06 22:17:44,1435.92,Starbucks,Weekend dinner,Food & Dining
+2981916a-8cc8-408a-85ff-3eb89a35048a,2026-02-01 12:19:26,669.9,Hardware Store,Medicines,Other
+6837df71-aef4-46b0-80a8-16f511f5cf7d,2025-07-08 23:17:23,999.0,Amazon Prime,Monthly streaming subscription,Subscriptions
+8283ca57-ed15-4c2b-844e-62c5c1ec8ca3,2025-10-28 05:40:49,960.6,KFC,Lunch order,Food & Dining
+8da7587d-b26a-4cca-8d97-04cbe655b59f,2025-03-24 12:56:23,2988.99,IndianOil,Diesel for car,Fuel
+9854365d-5942-463a-beda-24e687efa23d,2025-07-22 10:30:25,1117.83,Local Vendor,Office commute,Other
+ffdbe345-1762-4436-a638-4f07e2ee8f8e,2025-10-24 09:49:47,499.0,Amazon Prime,Annual membership,Subscriptions
+f898a35d-34c4-47b7-adc4-7b5a7e1b44eb,2025-10-12 13:41:14,1354.6,Swiggy,Coffee and snacks,Food & Dining
+d0bd5c32-0cd9-4d03-8e7c-851587b2252b,2025-10-16 17:25:25,825.34,KFC,Dinner delivery,Food & Dining
+6d561fbf-9c9d-4ba8-9dc7-f158284ab83d,2025-03-21 18:10:42,6887.12,Nykaa,Home appliances,Shopping
+d3610f55-8050-40ad-b70f-badd363f64c5,2025-03-07 14:59:37,1592.65,BookMyShow,Concert pass,Entertainment
+196889e5-fc22-43bc-9bcb-06e8e8a3657d,2025-03-17 15:31:09,773.84,KFC,Weekend dinner,Food & Dining
+ddecf5a2-85eb-4189-8ee9-416b44f99444,2025-03-31 03:47:28,845.43,IndianOil,Petrol refill,Fuel
+65931298-352f-4adf-8762-37f4751ca01d,2025-08-03 18:57:41,486.32,BookMyShow,Weekend movie,Entertainment
+cbd4c6cd-ce8a-47c8-a55b-c3a73a1cd874,2025-08-28 03:40:46,1231.95,Hardware Store,Office commute,Other
+f2cc2f07-24fa-4f70-8cc3-832b1f0a0973,2025-06-15 03:07:02,2751.1,Water Authority,Internet plan renewal,Utilities
+1a981a2c-808e-454f-bd50-e19a0b5181fe,2026-01-29 10:25:25,1436.51,PVR Cinemas,Concert pass,Entertainment
+ee74a074-ceff-486e-88c5-2ee6e7cd9d95,2025-03-04 18:43:15,2381.44,Nykaa,Home appliances,Shopping
+5e3f10d9-28bc-420b-9372-b022a573854c,2025-08-15 09:54:04,499.0,Hotstar,Annual membership,Subscriptions
+7d21732b-2f19-43a6-9272-8517985649be,2025-08-31 04:59:01,388.11,Zomato,Dinner delivery,Food & Dining
+5c5579b8-1727-4af2-bbe8-29976b525434,2025-05-04 22:01:54,296.56,Dominos,Coffee and snacks,Food & Dining
+3e14282b-b98d-4a6c-9a91-5247cdc5efe0,2025-12-28 03:54:50,1242.31,Starbucks,Dinner delivery,Food & Dining
+08d882ee-d479-4cf5-9610-7f0217cfab71,2025-06-09 11:03:14,7407.58,Reliance Digital,Clothing purchase,Shopping
+d8c91ed9-b3dc-4943-b549-b59f8b45fcb2,2025-05-15 15:15:09,1916.43,Bharat Petroleum,Fuel top-up,Fuel
+80fa0f9d-8005-48be-8499-1874361bbe15,2025-06-22 17:24:53,308.95,Zomato,Lunch order,Food & Dining
+8f620778-deec-403a-901c-0a221f5795c7,2025-09-30 03:41:21,421.57,INOX,Movie tickets,Entertainment
+e06b179f-7680-4919-b2c6-e87782b3770f,2025-04-05 12:21:44,1774.35,Water Authority,Monthly electricity bill,Utilities
+2b2becfd-c986-4665-81bf-f0eb4ed9e9ab,2026-02-15 09:25:57,1499.0,Netflix,Monthly streaming subscription,Subscriptions
+24c9af9e-fd19-49f0-a2a4-a4ced25052cb,2025-09-19 21:10:36,2155.05,Bharat Petroleum,Diesel for car,Fuel
+74491174-6611-4560-ae71-546e6ddb5c8f,2025-10-04 09:28:42,374.78,KFC,Weekend dinner,Food & Dining
+6edabbe5-4e01-4b5c-8b5c-f68a52332e6a,2025-07-14 11:04:50,1353.89,Zomato,Fast food,Food & Dining
+af324673-c9ff-4705-b272-21d2cccf4c6f,2025-12-22 23:09:22,3028.59,Electricity Board,Internet plan renewal,Utilities
+8d8f357d-5d66-429b-b95b-23c96a32c2fb,2025-07-06 10:55:09,7978.22,Myntra,Clothing purchase,Shopping
+2284f03d-6940-4672-88b2-28d23996a17a,2026-02-09 11:56:28,983.57,Dominos,Fast food,Food & Dining
+d6046b45-c620-4542-9237-b72856994510,2025-07-22 04:11:41,1367.38,PVR Cinemas,Weekend movie,Entertainment
+bf8ef3a0-2533-406f-aae5-3b03a5fc65ad,2026-02-09 15:25:15,756.02,PVR Cinemas,Movie tickets,Entertainment
+44afe0b6-1a14-4447-89eb-54cef5f0b452,2025-09-24 04:14:12,617.85,McDonalds,Weekend dinner,Food & Dining
+bf5315a2-0f6b-4332-9f92-cdde9e8a663d,2025-07-23 06:16:59,415.67,Dominos,Weekend dinner,Food & Dining
+fb0590c8-f6e9-4ffb-928b-fefd209362e7,2026-02-20 20:42:45,3625.34,Gas Agency,Cooking gas cylinder,Utilities
+fddde178-6f90-4f81-8472-b3c44ae474ec,2025-09-09 14:41:40,198.1,McDonalds,Dinner delivery,Food & Dining
+4a5c44f5-3f88-4211-8e3e-c5c019789865,2026-01-05 08:01:57,499.0,Gym Membership,Monthly streaming subscription,Subscriptions
+7fcaf3c9-f363-420f-945d-7572608bfc93,2025-08-28 01:31:24,542.8,Shell,Fuel top-up,Fuel
+c194bc49-2326-4a84-9c3b-1796724a87a9,2025-09-25 12:44:45,2737.5,Gas Agency,Mobile bill,Utilities
+d09db2b2-d53b-464e-ab06-0a3da6c58104,2025-03-29 16:45:01,1461.22,Local Vendor,Misc repairs,Other
+32b17d35-29f8-40ab-bf25-17d1a5fcde91,2025-10-21 00:07:28,1445.77,McDonalds,Lunch order,Food & Dining
+23ccf98b-5348-4654-8d05-26f3297f90d1,2025-06-09 08:59:15,608.35,Pharmacy,Misc repairs,Other
+89b52d9c-a54f-4582-b22e-57b031352ed0,2025-10-16 18:22:21,808.03,KFC,Coffee and snacks,Food & Dining
+0c8414f4-dc38-4858-a5f9-8cd784384cc1,2025-03-12 16:39:09,1679.07,Gas Agency,Cooking gas cylinder,Utilities
+8aa46c35-a007-4b98-9ab3-2295d474b9e1,2025-12-08 04:47:50,8471.75,Myntra,Groceries online,Shopping
+f7ddd148-f599-422a-9560-d37bf59d53ac,2025-10-11 03:28:51,1264.14,Starbucks,Dinner delivery,Food & Dining
+7253de2f-afb7-4825-afce-6791bb74fdeb,2025-04-29 07:58:59,8502.8,Amazon,Groceries online,Shopping
+44a0e4ad-5e2a-41a6-b1c8-eab3d0514750,2026-01-03 02:47:03,1850.85,Pharmacy,Medicines,Other
+09b505d9-75f4-4594-8369-de18fa94ade4,2025-12-25 14:02:34,2889.41,Water Authority,Water tax,Utilities
+acd8b4fe-fc2d-4595-bf4c-e48d6cbfeb7d,2025-08-09 01:27:13,544.03,Pharmacy,Medicines,Other
+cb7bd799-3244-4247-93d7-018cc1db06b2,2025-09-13 14:51:29,886.54,Shell,Diesel for car,Fuel
+0fd7bd0a-b32d-44d6-aea7-fb97a77f3c87,2025-09-16 23:28:38,8745.23,Reliance Digital,Clothing purchase,Shopping
+c9a9a847-c746-49c7-b963-3f7f68ba49ff,2025-05-31 00:55:07,2136.61,IndianOil,Diesel for car,Fuel
+32989338-5e49-4612-8c0b-6391e9e3471d,2026-02-21 06:23:12,499.0,Netflix,Fitness club fee,Subscriptions
+6e47d899-da87-4d84-b8c4-f61767b5dfe8,2026-01-28 04:10:53,3179.28,Myntra,Cosmetics,Shopping
+43f101ae-6bb7-433a-9050-cf6d52d19f2e,2026-01-28 17:26:50,999.0,Gym Membership,Fitness club fee,Subscriptions
+15a76730-de78-4e6e-88ea-441838be6fb9,2025-11-09 19:42:39,499.0,Amazon Prime,Monthly streaming subscription,Subscriptions
+c274a06f-3362-4ff5-98e0-dd0e81795432,2025-09-19 04:33:39,993.96,Water Authority,Water tax,Utilities
+01dba769-d359-41fb-83c1-464e6a38bd25,2025-04-29 06:29:10,199.0,Spotify,Annual membership,Subscriptions
+977368f5-df44-43f9-9a83-9b7efef55f72,2025-10-31 07:48:29,7430.48,Flipkart,Home appliances,Shopping
+e98cda39-74ea-4f2a-9e9e-43af3b33d599,2025-11-21 08:04:18,1233.59,INOX,Movie tickets,Entertainment
+009ab02e-6c43-4af9-9124-c24feb271df3,2025-09-09 11:28:04,1310.85,Zomato,Lunch order,Food & Dining
+22b61b86-85b7-434f-90f0-3d5b84f85be4,2025-03-07 18:45:27,871.63,Dominos,Lunch order,Food & Dining
+609917bf-0ddd-4eb3-a568-2198d2ee201e,2025-04-02 11:36:45,2315.34,Shell,Petrol refill,Fuel
+579e723d-52c7-443e-bbaf-88170a1090d7,2026-01-15 02:05:02,1251.07,Bharat Petroleum,Petrol refill,Fuel
+4f23a5c7-404e-4875-aafd-ec6715b272b6,2025-07-23 16:46:53,3476.77,Flipkart,Clothing purchase,Shopping
+b4fa1a6f-ec5f-46c5-bd35-be0414b9f935,2026-02-13 05:14:56,741.1,Ola,Cab ride,Other
+91c23f90-056a-4517-af7b-b0a72fec605a,2025-09-18 03:11:03,269.38,Starbucks,Weekend dinner,Food & Dining
+baca8061-31e6-4df1-8b4b-58688fd0f174,2026-02-03 12:44:42,8393.3,Amazon,Home appliances,Shopping
+7c455dd8-ec89-4a28-88c9-4d131b8e37a0,2025-07-11 19:19:18,1322.29,KFC,Dinner delivery,Food & Dining
+c9789b0f-8261-4bc1-b3b7-3127201695c6,2025-09-25 00:16:25,800.13,McDonalds,Fast food,Food & Dining
+27a65f01-6ac1-4f1c-be76-4b0500e7dde4,2025-12-24 12:46:31,977.63,Dominos,Coffee and snacks,Food & Dining
+46458925-b8cc-4c1e-b7f0-9a061747a763,2025-06-17 12:21:37,199.0,Amazon Prime,Fitness club fee,Subscriptions
+a0ae854e-1912-4d17-9eaf-6fbf349c978d,2025-08-12 15:11:20,9381.25,Myntra,Cosmetics,Shopping
+e0410ab3-fc47-49a2-a809-fe1f21a66ffe,2025-10-27 10:37:07,1252.52,BookMyShow,Movie tickets,Entertainment
+16f9d769-a28a-4335-b57c-a5b37681d979,2025-10-11 04:21:11,7562.37,Reliance Digital,Cosmetics,Shopping
+19766594-d6df-4d97-910f-72be386767a7,2026-01-15 09:19:31,871.42,Zomato,Fast food,Food & Dining
+aaa0d257-35c1-4853-a591-01d586bd84d5,2025-12-03 21:20:05,1122.65,McDonalds,Fast food,Food & Dining
+dd11b949-db50-4363-9588-4dba74ebb111,2025-03-02 06:51:42,2970.16,Electricity Board,Cooking gas cylinder,Utilities
+60ea13ed-74cd-432c-b154-67b61649874a,2026-01-26 23:28:47,869.82,Starbucks,Coffee and snacks,Food & Dining
+77a94dd9-0a77-48e6-8f99-f1ebb464e854,2025-10-18 00:17:58,3108.25,Amazon,Electronics,Shopping
+3dc548cb-32c6-4f7d-af53-c0fc36e08465,2025-05-24 06:19:55,672.33,Electricity Board,Water tax,Utilities
+d19ed9af-b6c1-4e07-a900-8a041a6264ea,2025-10-15 06:12:25,3504.75,Airtel Broadband,Monthly electricity bill,Utilities
+cdee2c6c-c9bb-4466-9abf-39fa3e979d8b,2025-03-12 06:44:10,2139.14,Shell,Fuel top-up,Fuel
+4c703801-6272-4083-b6a1-7edf9f17d04d,2025-09-06 11:04:35,2730.76,Airtel Broadband,Water tax,Utilities
+8dadf757-6455-4a1a-a3bf-58a1ff354820,2025-09-12 23:14:37,948.53,Starbucks,Dinner delivery,Food & Dining
+813f1c0c-fc60-453b-b498-525a017ab981,2025-12-21 14:59:50,607.62,INOX,Weekend movie,Entertainment
+226b8d42-d7ef-4a6d-ab1f-f25df6d6d74f,2025-11-29 08:00:48,199.0,Gym Membership,Annual membership,Subscriptions
+59d28b82-81cc-42a3-aedc-66171de85b38,2025-06-16 08:24:31,1147.7,McDonalds,Dinner delivery,Food & Dining
+1d4a8203-5c5d-4d58-875a-7a4f9c1b1310,2025-06-20 16:40:53,8051.23,Reliance Digital,Electronics,Shopping
+08cbae0f-fadc-4eac-bc86-7b85a3aeb9bd,2025-09-06 23:17:00,836.09,PVR Cinemas,Movie tickets,Entertainment
+a712d987-0897-4aca-8c27-4c531accc1d1,2025-10-11 23:12:07,1156.44,Dominos,Lunch order,Food & Dining
+23f56c0c-99c4-47e4-b2e5-a18ca0d51bb6,2025-05-01 01:59:24,4377.63,Reliance Digital,Home appliances,Shopping
+c9dcb352-c96e-4063-b219-8e48faba72de,2025-05-31 13:44:13,629.42,BookMyShow,Concert pass,Entertainment
+930e74a0-3f60-4189-a94f-c5a13b6051fb,2025-07-02 06:46:42,2998.7,HP Petrol Pump,Diesel for car,Fuel
+a811da4d-d461-4eff-8003-83eb833e3c62,2026-01-21 06:09:50,985.34,McDonalds,Lunch order,Food & Dining
+2dd9eb16-fd1f-4a7d-ae76-2018c42c6d5e,2025-05-05 18:34:16,1499.0,Gym Membership,Fitness club fee,Subscriptions
+a3b24f77-6dc0-4751-8f7e-21d5d8cc9bb5,2025-10-23 13:32:55,1716.98,Shell,Diesel for car,Fuel
+d987f39e-c1e5-4438-9f44-fffecc3c3cb9,2025-12-16 03:25:26,480.2,PVR Cinemas,Weekend movie,Entertainment
+b0a6fe09-4433-4aa4-a4b3-226858bf38f6,2025-11-08 18:33:11,1098.77,Dominos,Lunch order,Food & Dining
+531179b7-d94c-4107-a236-1abdb3952780,2025-09-06 01:36:34,199.0,Netflix,Music app premium,Subscriptions
+a42e081a-1cd9-4aea-9978-475e5e327102,2025-12-02 12:40:39,529.61,Electricity Board,Water tax,Utilities
+88d9ae6e-cd97-4af9-9537-1da06837bd75,2026-01-29 09:28:54,999.0,Amazon Prime,Monthly streaming subscription,Subscriptions
+f29e27f9-ae1d-433b-b0dc-6435177d121e,2025-04-12 05:40:12,3796.04,Gas Agency,Mobile bill,Utilities
+8664b2df-cd08-4aac-8004-82569a0bb58b,2025-04-12 08:58:18,1448.83,KFC,Lunch order,Food & Dining
+2b27de0f-3ed3-4fd2-82c3-33d1485cd959,2025-12-20 05:46:23,7625.95,Flipkart,Cosmetics,Shopping
+51d5f72e-88c1-4c1e-a8b3-d81586844d3a,2025-05-29 05:08:57,6953.08,Reliance Digital,Groceries online,Shopping
+b7357696-6a5c-45fa-9485-5ba6f379ba59,2025-06-05 15:51:47,1907.29,PVR Cinemas,Weekend movie,Entertainment
+abf93b34-0ba8-4012-bb8d-097c35d1c636,2025-05-05 21:20:26,534.78,INOX,Concert pass,Entertainment
+496d6ff1-f72e-4ff7-826c-18ab90d194de,2025-03-21 05:54:56,2891.39,Jio Postpaid,Monthly electricity bill,Utilities
+c8791c8e-04c6-4d3b-a906-6fa7c8a49481,2025-10-31 23:01:25,2965.34,IndianOil,Petrol refill,Fuel
+6c42d607-a93d-4ace-bed9-10fb4a7f3d9d,2025-11-24 19:10:33,968.44,Swiggy,Dinner delivery,Food & Dining
+f6b1d0bf-2898-4799-8fe9-d51f71c91139,2025-08-16 12:12:58,3803.51,Flipkart,Electronics,Shopping
+598de87c-bfa9-42ef-9f7c-7b0d0b220123,2025-11-11 10:30:02,999.0,Netflix,Annual membership,Subscriptions
+494aa1ba-575a-4b25-8831-4e7c240b3919,2025-06-10 06:28:13,999.0,Gym Membership,Music app premium,Subscriptions
+662f900d-988e-4331-b270-873d50f39a89,2025-12-24 11:08:06,2329.43,Water Authority,Cooking gas cylinder,Utilities
+f4c1e93d-7a80-42bb-9e29-299a5dd8e321,2025-08-18 14:39:02,1781.31,Hardware Store,Misc repairs,Other
+da0afb04-6d22-479a-8373-dd7a15d8361a,2025-04-16 18:15:44,555.62,Ola,Medicines,Other
+f8ecbc2b-bbb9-4935-ab76-16ac16016b31,2025-09-02 04:43:36,8209.88,Reliance Digital,Groceries online,Shopping
+e1e8abd8-6970-4b8e-8818-d075cdc8a3e4,2025-03-14 16:12:07,400.95,Starbucks,Weekend dinner,Food & Dining
+08796ec3-21e7-4c75-8f88-df2b0f3c55d8,2025-05-13 10:25:30,2558.46,Water Authority,Monthly electricity bill,Utilities
+a3e644b7-00ac-4e47-8e8c-26656fa275f4,2026-01-23 15:34:03,3641.61,Water Authority,Internet plan renewal,Utilities
+d9697f0b-a795-4e45-99c9-ef40038b4b33,2026-02-01 21:28:39,2549.37,Water Authority,Cooking gas cylinder,Utilities
+b8b82c71-b5b7-45b2-929d-f0c8acc9febb,2025-09-25 11:56:40,2764.14,Jio Postpaid,Cooking gas cylinder,Utilities
+a0fbc23b-6ba9-4ed5-9e84-b2f3536a522f,2025-06-04 21:23:22,2160.07,Water Authority,Cooking gas cylinder,Utilities
+ca948eda-b094-4d49-bb9e-fc79445b4fed,2025-07-27 06:51:53,499.0,Gym Membership,Music app premium,Subscriptions
+75fc002c-5f5f-40a2-8064-e04e060d09bb,2026-02-07 13:46:30,6514.11,Reliance Digital,Electronics,Shopping
+4f9eb8d0-696d-4593-8dd7-9681d16e60a0,2025-12-03 00:17:11,1379.32,PVR Cinemas,Weekend movie,Entertainment
+78a638b9-4386-4a7b-9c13-cbca9f9e8de6,2026-02-10 13:22:34,1962.41,Uber,Office commute,Other
+80b43c20-0e1a-42ca-bc06-f8b5d1c0beb7,2025-09-12 07:31:48,1812.56,Ola,Office commute,Other
+fee04913-7e64-4c04-bad3-ddad41e18fb7,2025-08-09 10:51:11,1056.48,Starbucks,Lunch order,Food & Dining
+e946e64f-859c-48aa-8726-ecc33c5da7eb,2025-11-13 23:39:12,999.0,Hotstar,Monthly streaming subscription,Subscriptions
+bf0fbfa4-2394-4dce-a6bc-9fa4eec1834d,2025-11-03 22:38:07,3176.19,Amazon,Clothing purchase,Shopping
+a6b0001c-a358-4192-8310-8275c2f9454c,2025-03-10 01:12:56,1832.11,Airtel Broadband,Water tax,Utilities
+9a8f0d71-9e2c-4992-bc8c-c7d19df1b57a,2025-11-11 23:57:08,6155.27,Amazon,Electronics,Shopping
+3d032fb7-9cfa-4c06-9dad-023cca0234ae,2025-09-04 21:30:10,1861.67,INOX,Weekend movie,Entertainment
+4b42a10c-f79b-46ad-b4ab-d98876d62660,2025-10-02 15:22:20,2137.16,Shell,Fuel top-up,Fuel
+cfe66bd1-f709-436e-b4b7-180e3357db0d,2026-01-17 14:36:14,1499.0,Spotify,Monthly streaming subscription,Subscriptions
+c7dc759c-7dc5-4dae-828d-811a8b106ad0,2025-03-19 23:47:34,9897.31,Nykaa,Electronics,Shopping
+70e7fd81-4f4e-4b23-b4e5-899591785831,2025-07-16 22:35:08,2516.8,HP Petrol Pump,Fuel top-up,Fuel
+614afc3f-0ec0-43c0-a178-c2daf09d723c,2025-03-15 08:30:41,495.94,McDonalds,Coffee and snacks,Food & Dining
+3c8aba3d-eb1b-4d69-ab64-c63ce5058917,2025-08-02 06:38:39,2383.63,Flipkart,Clothing purchase,Shopping
+a8ef4c01-f657-4fb6-b98d-890c790e08ad,2025-12-10 14:34:05,1922.66,HP Petrol Pump,Fuel top-up,Fuel
+71d5c6a0-f716-4057-b166-50c57abeaa29,2025-11-08 09:27:02,1146.23,Electricity Board,Internet plan renewal,Utilities
+04ac5197-4f48-43e5-9778-d90189671217,2025-11-23 11:21:53,453.58,Dominos,Weekend dinner,Food & Dining
+c99870d0-7a82-46b7-9cf5-f9aeacda4810,2025-06-24 19:41:29,316.82,Zomato,Dinner delivery,Food & Dining
+7affb8c4-38a8-46d1-9a50-658f3376afb3,2025-10-22 11:31:02,300.07,INOX,Weekend movie,Entertainment
+b9b22b93-066d-4985-bb0f-594f7a566393,2025-06-25 14:58:32,2747.55,Airtel Broadband,Internet plan renewal,Utilities
+cefe3d06-90fa-489c-99a2-8b0be174635e,2025-05-08 00:03:44,1002.51,PVR Cinemas,Movie tickets,Entertainment
+3635b990-31f3-4fb8-aa56-9a96f7788f36,2025-11-22 19:07:29,1479.9,Zomato,Fast food,Food & Dining
+14060891-37e3-4e2a-bb7c-e838e8a5f38d,2025-09-09 19:48:01,199.0,Hotstar,Monthly streaming subscription,Subscriptions
+dca20085-34c1-4fdf-bf55-5cffff413021,2025-10-21 01:16:39,943.93,Flipkart,Electronics,Shopping
+16fbab36-9c6f-4f56-a36d-474013b019e8,2025-06-25 03:14:23,1844.95,HP Petrol Pump,Petrol refill,Fuel
+6361b0cc-b2df-4da5-9b13-85e1ac60ccf1,2025-11-24 11:15:27,9305.58,Reliance Digital,Groceries online,Shopping
+382d5a58-df49-42c7-ad19-f7fe82725820,2025-04-04 07:46:17,447.6,Uber,Misc repairs,Other
+ba6b7354-2bf3-44ac-9f04-76c5af33d0df,2026-01-12 20:53:10,770.17,Zomato,Fast food,Food & Dining
+b14b36f0-1cc7-44cc-a84f-43fd6dfc1d4d,2025-04-01 06:10:24,574.02,Airtel Broadband,Internet plan renewal,Utilities
+ebb24db7-8f25-4e37-a5eb-9312c5c42b94,2025-08-26 12:48:01,628.24,Pharmacy,Daily needs,Other
+e13d356a-95c8-498c-8cf5-2e8294816ae6,2025-06-26 01:20:07,1324.12,Gas Agency,Mobile bill,Utilities
+1ffae2cb-bc13-4e38-9c86-9d9429d9568f,2025-12-09 20:37:02,1208.73,Dominos,Fast food,Food & Dining
+04c7b4e9-ff34-41e2-8a45-56b9be7aa788,2025-08-22 22:21:27,999.87,Starbucks,Dinner delivery,Food & Dining
+ad63321d-15dc-4bf0-bdd4-358e44932d61,2025-08-16 06:17:39,999.0,Netflix,Fitness club fee,Subscriptions
+18665253-a1b5-4365-a8db-9922e53e4c5d,2025-11-21 02:19:29,197.12,Dominos,Weekend dinner,Food & Dining
+3b271859-387d-4d88-808c-b266260bfdd1,2025-04-19 09:27:08,560.21,Ola,Office commute,Other
+8456eb1a-a90c-46f7-9344-ffe41a859fcb,2025-12-30 07:40:07,1864.45,Airtel Broadband,Mobile bill,Utilities
+e6276d68-a83c-4776-aeac-a7067323ff65,2025-12-12 10:14:22,1011.12,Starbucks,Dinner delivery,Food & Dining
+ab479d7d-ae25-49d6-8a75-94c3fe25159d,2025-08-27 01:48:12,999.0,Spotify,Fitness club fee,Subscriptions
+71ffa576-02fa-4120-adbd-cad3145d20b1,2025-11-24 03:37:30,1258.04,Dominos,Coffee and snacks,Food & Dining
+6ea84e84-1b4d-4241-b841-1bc52bfd6970,2025-08-13 15:43:26,1205.16,Dominos,Dinner delivery,Food & Dining
+ecc1eed1-0b31-4618-92af-ba311c4e7b8f,2025-04-22 13:52:02,1442.04,Flipkart,Groceries online,Shopping
+ff63d237-0a75-4f52-b113-f2fa601d31af,2025-03-08 20:45:05,158.44,Starbucks,Weekend dinner,Food & Dining
+e2a92c4e-188d-454d-8b01-38eac875c9ea,2025-08-16 07:46:36,1945.51,Airtel Broadband,Water tax,Utilities
+bfaeb3c5-54cc-4f11-91f4-b49c7fc241f0,2025-06-23 06:14:51,5980.6,Amazon,Clothing purchase,Shopping
+557b010e-4931-4ebc-a269-ace667093ee6,2026-02-12 12:13:27,532.56,Starbucks,Weekend dinner,Food & Dining
+f702e133-6c6a-4693-b3e0-2b65c5b730eb,2025-12-14 21:41:08,8583.97,Amazon,Groceries online,Shopping
+f2f5a549-7273-49c9-a69b-354656df1f25,2025-08-09 12:56:26,199.0,Amazon Prime,Monthly streaming subscription,Subscriptions
+8ceec2e2-d833-4f30-affa-55b34c4721b5,2025-07-26 04:34:40,1076.05,Swiggy,Dinner delivery,Food & Dining
+d36ebdd7-1860-4b6b-b303-80f3ab6bd584,2025-09-27 03:33:16,1521.06,Electricity Board,Water tax,Utilities
+29717be0-fa87-49b3-bfb5-5dee0de13963,2026-02-19 17:31:59,999.0,Netflix,Annual membership,Subscriptions
+e1fd5e21-cb9f-4486-9764-354483754fa7,2025-06-15 02:15:43,1290.44,Electricity Board,Mobile bill,Utilities
+6e7e5cfd-fb80-4293-a76e-3181765b2035,2025-07-09 00:08:25,332.85,Hardware Store,Office commute,Other
+d6367a13-af68-4c0a-981a-6de2c423d03d,2025-06-09 23:50:24,6196.53,Amazon,Cosmetics,Shopping
+d0a452ef-7be4-44d5-93a2-39977568c74b,2025-12-18 05:02:48,1024.43,Swiggy,Lunch order,Food & Dining
+17e60198-50a4-48c5-a6eb-80c3fbe7afd5,2025-11-02 11:05:55,999.0,Hotstar,Music app premium,Subscriptions
+81759533-eb4b-422f-80a5-bed73ffc22fa,2025-12-04 05:52:42,645.54,PVR Cinemas,Concert pass,Entertainment
+47b85b15-71b6-4148-bda3-57f36bbc0ff0,2025-07-22 16:56:08,593.33,Jio Postpaid,Mobile bill,Utilities
+c95c33af-03dd-40fc-850a-9fe424bb9bbe,2025-06-02 22:49:07,1601.62,PVR Cinemas,Concert pass,Entertainment
+0968b687-fc8f-4161-809a-8c4e52349ea6,2025-12-08 21:21:16,828.33,Starbucks,Coffee and snacks,Food & Dining
+a2af6e9e-2eab-4f22-979f-96a76ec657ca,2026-01-31 08:31:21,493.31,Zomato,Coffee and snacks,Food & Dining
+c82dfbf5-65c6-4e10-b958-2d5169a8da6e,2026-02-18 13:35:07,713.48,Swiggy,Dinner delivery,Food & Dining
+3d84ea75-3ec6-4d2c-b6f2-3457b9e86816,2025-07-16 02:52:18,9074.24,Amazon,Home appliances,Shopping
+516a9438-fd23-4b7f-8a4e-9858b9b07677,2025-08-29 21:23:27,453.9,KFC,Weekend dinner,Food & Dining
+f82b11ea-cccf-4c56-8fd5-2667e6378b32,2025-05-26 04:20:23,5518.43,Nykaa,Home appliances,Shopping
+9a6353c4-291c-451a-97cc-8429ccf0aff0,2025-09-28 05:12:25,1372.64,Reliance Digital,Clothing purchase,Shopping
+15fad68b-b102-4849-9230-3b4d70670457,2025-08-25 22:00:07,837.53,Dominos,Dinner delivery,Food & Dining
+b0c58bfd-3fb2-4508-bcc7-feb8c37ce5a1,2025-12-02 05:29:57,1215.5,Reliance Digital,Clothing purchase,Shopping
+74681e3f-a31f-43c8-bb16-d3f88f7ae38c,2025-03-04 13:27:20,7687.75,Nykaa,Groceries online,Shopping
+1e0ed718-f0c5-40ea-a61a-f947be72e4a9,2025-10-16 19:41:49,1368.44,Jio Postpaid,Mobile bill,Utilities
+b07052dc-2c73-4fe5-8a7f-f8de8d6a81d7,2025-10-07 01:32:11,846.18,IndianOil,Fuel top-up,Fuel
+b7554362-067c-49b6-b2e9-ae606303ebf2,2025-08-05 06:37:07,1062.15,Swiggy,Fast food,Food & Dining
+0b231e73-0d09-4c6a-96e7-104e914e6efa,2025-06-06 05:16:45,5312.62,Myntra,Cosmetics,Shopping
+be1b2c97-f2c8-4b5f-8b3a-4de2848ccd16,2025-05-19 04:21:20,304.47,McDonalds,Dinner delivery,Food & Dining
+a7b61328-9d47-42cc-b54e-5ba1da19e858,2025-08-04 21:35:17,3791.92,Jio Postpaid,Water tax,Utilities
+b9a3f268-d5ae-40c3-94c8-6916f73b49ad,2025-09-14 04:48:48,974.64,Local Vendor,Cab ride,Other
+3f58e0f2-8209-44ac-8347-ca7103a7713d,2025-11-20 01:39:50,499.0,Amazon Prime,Annual membership,Subscriptions
+1fdaa31b-8d7d-41b1-8723-48b4f0c23f46,2026-01-27 06:50:19,61.57,Local Vendor,Office commute,Other
+bfe7612f-df65-4680-8e3f-ede91dbf33ed,2025-04-19 06:05:27,9470.53,Reliance Digital,Cosmetics,Shopping
+6360f20c-168d-4ef7-8dff-f1791a2dea0a,2025-08-08 08:37:09,1499.0,Gym Membership,Fitness club fee,Subscriptions
+23d481cc-37e7-4ff4-bd69-f3a98b323b5e,2025-07-12 17:12:45,657.61,McDonalds,Coffee and snacks,Food & Dining
+5a42c017-ef5a-49ad-a4e1-4b9806ee73ea,2025-04-29 08:00:45,773.28,KFC,Coffee and snacks,Food & Dining
+6afe3301-0786-4490-9f46-fc79d85b3ce7,2025-06-05 14:44:12,349.57,Uber,Office commute,Other
+26f45f43-80bd-41c2-b636-661c20e775df,2025-03-15 23:25:30,421.47,Zomato,Lunch order,Food & Dining
+1053acec-fc0b-49c8-b292-e7e6c82da4d1,2026-01-20 17:35:10,499.0,Amazon Prime,Annual membership,Subscriptions
+ecbdefd0-8934-4b56-8587-7ef2a417d904,2026-01-01 07:18:43,4209.27,Reliance Digital,Cosmetics,Shopping
+b6d62092-7862-4c48-bbf8-27c54cad2b56,2025-03-24 20:30:29,1844.8,Airtel Broadband,Water tax,Utilities
+d03176bf-9abe-4116-a57d-41d13b234b82,2025-04-02 15:59:35,2922.11,Jio Postpaid,Monthly electricity bill,Utilities
+ad3e9473-7cad-48ba-b6aa-b96393992ae2,2025-03-27 06:06:52,875.81,Uber,Office commute,Other
+cf139fad-2d40-402d-917e-7d49df977d44,2025-03-11 06:39:07,4802.16,Reliance Digital,Clothing purchase,Shopping
+43e5b7b6-3051-4eb7-b5aa-077ed1ab7ec4,2026-01-29 15:29:45,199.0,Gym Membership,Monthly streaming subscription,Subscriptions
+8466f2a9-03df-4e0b-915d-b69e00b143ae,2025-11-04 20:57:14,9072.17,Flipkart,Groceries online,Shopping
+fc565bf8-68ba-4236-b950-f309c934f677,2026-01-25 04:03:55,558.4,Swiggy,Fast food,Food & Dining
+ba911270-40b4-4a6c-9ba3-47b09e66e713,2026-02-01 04:41:41,1638.82,PVR Cinemas,Concert pass,Entertainment
+8af03782-ba02-4446-9415-fac358f4bb8f,2026-02-15 07:32:58,1274.32,McDonalds,Lunch order,Food & Dining
+7a07586d-133f-499e-9156-1655c38e1d72,2025-02-22 04:10:48,6199.54,Amazon,Electronics,Shopping
+19fdee4f-5b84-48f0-b734-b85501dbd631,2025-08-19 01:14:28,1494.02,Dominos,Fast food,Food & Dining
+cc1a5165-c136-4db7-a68c-6c8ff8cd1368,2025-04-06 00:04:41,1589.37,Hardware Store,Medicines,Other
+6d3a8f87-913a-403d-ad6c-109d9a4fe301,2025-10-03 20:47:04,1094.47,Shell,Petrol refill,Fuel
+c609be58-e2a6-4039-a3af-5991a7e7df82,2025-04-05 15:18:35,5619.84,Myntra,Groceries online,Shopping
+12a017b2-dbfc-49ba-b19e-1f910fdaf3d5,2025-04-25 07:45:22,1398.52,Shell,Fuel top-up,Fuel
+ae872e59-117e-4b5a-b213-28c4e2736614,2025-02-28 06:41:20,1793.04,INOX,Weekend movie,Entertainment
+c1984ecb-629a-4883-9e62-21b374ac423d,2026-01-24 07:11:06,199.0,Hotstar,Music app premium,Subscriptions
+63b7291f-b8ed-49ac-9c12-a73c9874f0e2,2025-10-13 20:30:48,1207.57,Jio Postpaid,Monthly electricity bill,Utilities
+be14dcfe-80b0-4d49-b963-ee3bafaa83f0,2025-07-18 17:17:00,5433.25,Reliance Digital,Groceries online,Shopping
+9ec57c51-2923-42d3-b761-5f81437bcd92,2025-05-20 03:54:37,1952.94,Nykaa,Electronics,Shopping
+ee525bd8-53db-4921-a942-22ffa29e79d9,2025-08-11 09:00:56,1499.0,Spotify,Annual membership,Subscriptions
+0ae7fe55-a538-4bfa-91b5-3d89faf870b5,2025-04-30 12:22:47,1289.02,Starbucks,Dinner delivery,Food & Dining
+344f7b43-2a5a-4488-9217-2decd68b11c9,2025-06-27 16:38:40,876.31,PVR Cinemas,Concert pass,Entertainment
+04d4b8fd-416f-49cb-87ce-1829377b1f83,2025-10-08 23:10:00,861.09,KFC,Lunch order,Food & Dining
+0c29581a-dbae-4bf5-93c5-a4313cff402a,2025-08-13 01:05:10,334.24,PVR Cinemas,Movie tickets,Entertainment
+f2f68054-d93a-41b8-a847-5a0e4a517174,2025-06-04 09:37:07,1239.45,PVR Cinemas,Movie tickets,Entertainment
+f5dcb0be-f552-4538-a957-3d415c35f01e,2025-10-14 07:15:32,1287.11,INOX,Concert pass,Entertainment
+57db2c79-9a06-475a-8c98-bce73ef8a38c,2025-11-08 01:14:41,532.46,Jio Postpaid,Monthly electricity bill,Utilities
+075e5508-4561-4416-8503-70d2b7e3c876,2026-02-06 10:24:08,1987.55,Pharmacy,Misc repairs,Other
+b0b88701-8157-4d8b-8340-2da663c681b2,2025-03-11 23:07:32,1583.43,Jio Postpaid,Internet plan renewal,Utilities
+a357a6b8-ae7e-43af-bf70-1b5cdfa37269,2025-06-20 11:42:15,826.61,Pharmacy,Daily needs,Other
+443c0c28-d16e-4788-9769-7ea7faad32f7,2025-07-05 19:29:40,1236.66,INOX,Weekend movie,Entertainment
+d05d0537-a16b-4cda-b418-0251f0bdbc29,2025-03-15 20:44:15,6804.89,Reliance Digital,Clothing purchase,Shopping
+a972fe01-6ef4-4ebd-a15f-1b614765e3e4,2025-02-24 14:52:07,2907.86,Reliance Digital,Home appliances,Shopping
+5ce9b58c-8118-43ff-9415-f007cab0f5d6,2025-05-18 23:11:26,1406.38,Hardware Store,Daily needs,Other
+5f1a7f9e-0d99-48eb-b370-ac532991a920,2025-08-12 18:02:08,999.0,Netflix,Fitness club fee,Subscriptions
+f690f7b7-fd2b-4fc0-a099-e50ad4101923,2025-09-05 21:43:45,1909.52,BookMyShow,Weekend movie,Entertainment
+b5e8fe92-0b72-42a8-bfcf-a1a890f3d0a0,2025-11-04 08:27:55,451.49,Starbucks,Fast food,Food & Dining
+8e86b3df-c5dd-4eee-9d42-aa905452b353,2025-06-23 00:11:55,1467.54,Dominos,Fast food,Food & Dining
+42e4cec9-d8ef-494c-9a30-44be662dce5c,2026-02-13 12:55:09,647.77,Swiggy,Coffee and snacks,Food & Dining
+aade8006-7135-4652-a3e9-0cc1ebdf321a,2025-09-07 15:29:59,1246.73,Zomato,Lunch order,Food & Dining
+d9e51c24-a0dd-4760-99b1-1d8453d09362,2025-10-01 19:14:26,1633.75,Water Authority,Mobile bill,Utilities
+ec6df9e2-89d8-434b-bb3e-f19f5bcde3fc,2025-08-11 04:48:21,448.33,McDonalds,Coffee and snacks,Food & Dining
+15721b1e-aa75-4811-ba0b-0ddcb73188b6,2025-08-17 05:08:04,9136.61,Amazon,Clothing purchase,Shopping
+e207a78b-b1f1-405f-903b-01345d374eba,2025-08-09 17:04:25,3564.48,Water Authority,Cooking gas cylinder,Utilities
+f124354e-09d6-478f-b39b-ea1b696d0c48,2025-08-21 09:54:37,2045.74,IndianOil,Petrol refill,Fuel
+664b019b-8ac8-4603-aa36-5e9fb370e0d1,2025-07-25 16:26:55,499.0,Amazon Prime,Fitness club fee,Subscriptions
+7e288e3b-d9c3-49ff-aa06-49c5c08b211b,2025-05-18 12:16:49,1288.79,KFC,Dinner delivery,Food & Dining
+4be380ff-36f8-4395-9399-121f24328f83,2025-06-11 20:03:04,825.46,Jio Postpaid,Monthly electricity bill,Utilities
+8f015a0e-cadf-4dd0-9b9c-6ca1d84766cd,2025-09-04 17:58:34,1774.1,Jio Postpaid,Internet plan renewal,Utilities
+1ea3ceae-297a-40c9-b954-bc5f37da5697,2025-11-09 10:02:16,7398.85,Nykaa,Electronics,Shopping
+1011fdf7-2a8a-4c4d-9d8c-9eaf5a810003,2025-03-28 02:12:31,3226.23,Water Authority,Mobile bill,Utilities
+4cfea28a-b177-4509-93b0-f6ea48e3efde,2025-04-07 21:54:06,642.75,McDonalds,Lunch order,Food & Dining
+6b7a072b-2ed5-4570-8aa4-2a190a545072,2025-03-09 05:44:28,804.09,Zomato,Coffee and snacks,Food & Dining
+017af562-efe6-4eb9-be87-f2f3e436b1b2,2026-02-07 20:06:01,499.0,Spotify,Annual membership,Subscriptions
+a0ffa92a-d5ca-45f5-b757-c5088586395a,2025-03-30 12:30:19,1499.0,Hotstar,Annual membership,Subscriptions
+d97d10e9-92ec-4e6c-b810-6d0de676f9e0,2026-02-08 10:02:43,1889.61,Uber,Medicines,Other
+aff80eba-dd3a-482e-b6b2-f060ffc5f04b,2025-03-14 02:16:20,1733.49,Airtel Broadband,Monthly electricity bill,Utilities
+fbed7321-833f-4b4e-9f1c-8d6f7eb4a994,2025-04-04 12:28:12,1257.86,McDonalds,Weekend dinner,Food & Dining
+cfb2fbd3-8b5a-445c-a234-22c5fd0434dd,2025-03-12 12:10:23,2599.32,Water Authority,Mobile bill,Utilities
+a757718e-f15d-4561-a19d-2d01062390b1,2025-03-09 18:32:55,1499.0,Netflix,Music app premium,Subscriptions
+abadccbf-953c-44b3-b224-0b113b977f7f,2025-08-03 23:22:59,8417.69,Myntra,Cosmetics,Shopping
+9201b075-8372-48ad-85af-078896127250,2025-08-19 08:35:44,656.67,Zomato,Lunch order,Food & Dining
+404eded8-ed72-4530-ba73-d40f52751bac,2025-06-06 07:12:26,5753.29,Amazon,Home appliances,Shopping
+d25bdef0-30f0-4b88-8610-cb881d5b4061,2025-11-05 00:58:48,727.15,Electricity Board,Water tax,Utilities
+26facacf-f36a-4255-8cc1-b636423e6c96,2025-06-14 01:06:12,832.06,IndianOil,Petrol refill,Fuel
+008c3945-9353-4150-b73a-753f8375df2d,2025-05-17 00:43:10,4157.56,Reliance Digital,Clothing purchase,Shopping
+c9a1a2a5-f6e1-4740-b052-5086f50cc7f8,2025-03-23 17:09:30,1182.47,Pharmacy,Daily needs,Other
+fe306892-9416-41a4-ac84-6bc2fc7a26cb,2025-07-01 14:18:14,499.0,Netflix,Annual membership,Subscriptions
+0b2d381c-1bfb-471b-9235-aedece4e34c5,2025-04-12 14:31:27,672.53,Swiggy,Fast food,Food & Dining
+c127b043-7578-43eb-be8c-f9decb3f5c2c,2025-07-15 15:58:09,499.0,Spotify,Annual membership,Subscriptions
+cd7dba7a-3a8b-4b19-ab7f-60c690273ebf,2025-03-28 19:13:15,499.0,Spotify,Fitness club fee,Subscriptions
+54414eb8-a364-4317-919d-f5eab3899b33,2025-11-11 14:11:21,1132.49,Swiggy,Weekend dinner,Food & Dining
+9a52c759-f502-4c59-bf6a-dc82e9621872,2025-03-09 08:19:26,199.0,Amazon Prime,Annual membership,Subscriptions
+47a9ab0c-ff2a-4c34-9865-ca4884e93d4a,2025-10-09 20:08:04,999.0,Spotify,Monthly streaming subscription,Subscriptions
+b3aea0c9-79dc-45fe-b984-4cb9a6794264,2025-12-02 15:38:39,1057.61,HP Petrol Pump,Petrol refill,Fuel
+5d55b44f-88cc-4a2e-ae60-b4927beecdb2,2025-09-08 01:51:51,1762.25,Uber,Office commute,Other
+16cdb20b-d691-4844-b326-ade0d89f1494,2025-05-01 17:42:39,199.0,Gym Membership,Fitness club fee,Subscriptions
+591f0121-f599-4593-85d5-a9f9581fa22b,2025-03-12 15:11:02,848.29,Shell,Petrol refill,Fuel
+da1d5121-0090-499c-b8e2-c9d3a4d6a396,2026-01-14 15:50:16,7579.67,Nykaa,Groceries online,Shopping
+a0d329c5-b87d-4355-91a9-9e339c0f861b,2025-05-17 04:39:55,3480.82,Gas Agency,Internet plan renewal,Utilities
+9a05c3b7-b066-4932-98cd-4ec994065df0,2026-02-18 18:27:56,895.64,McDonalds,Weekend dinner,Food & Dining
+f5368306-c4e8-4625-be0e-9df28e566005,2025-06-08 10:05:37,1637.84,PVR Cinemas,Concert pass,Entertainment
+a65c36b5-51e6-46f3-a9c8-d5f248494ebe,2025-06-09 13:07:32,703.23,Zomato,Weekend dinner,Food & Dining
+81a204bd-1ccd-4a23-b58f-d5a439ccd1ce,2025-06-29 18:31:35,1217.8,Nykaa,Groceries online,Shopping
+1193ce40-8a2b-4a46-8a7f-6227cc948d01,2026-02-22 18:57:00,1500.0,youtube,electronics,Shopping

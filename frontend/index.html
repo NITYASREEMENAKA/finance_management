@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Personal Finance Advisor</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <div class="logo">
+                <span class="gradient-text">Aura</span> Finance
+            </div>
+            <nav>
+                <a href="#" class="active">Dashboard</a>
+                <a href="#">Transactions</a>
+                <a href="#">Investments</a>
+            </nav>
+            <div class="user-profile">
+                <img src="https://ui-avatars.com/api/?name=User&background=3b82f6&color=fff" alt="User">
+            </div>
+        </header>
+
+        <main class="dashboard-grid">
+            <!-- Left Column: Input Forms -->
+            <section class="panel input-section">
+                <h2>Add Expense</h2>
+                <form id="expense-form">
+                    <div class="input-group">
+                        <label>Amount (₹)</label>
+                        <input type="number" id="amount" placeholder="e.g. 500" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Merchant</label>
+                        <input type="text" id="merchant" placeholder="e.g. Amazon" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Description</label>
+                        <input type="text" id="description" placeholder="e.g. Electronics" required>
+                    </div>
+                    <button type="submit" class="btn-primary">Add Transaction</button>
+                </form>
+
+                <div class="divider"></div>
+
+                <h2>Scan Receipt</h2>
+                <form id="receipt-form">
+                    <div class="input-group">
+                        <label class="file-upload">
+                            <input type="file" id="receipt-file" accept="image/*">
+                            <span>📎 Choose Image</span>
+                        </label>
+                    </div>
+                    <button type="button" id="scan-btn" class="btn-secondary">Auto-Fill from Receipt</button>
+                    <div id="scan-status" class="status-text"></div>
+                </form>
+            </section>
+
+            <!-- Center Column: Charts -->
+            <section class="panel charts-section">
+                <h2>Spending Overview</h2>
+                <div class="chart-container">
+                    <canvas id="categoryChart"></canvas>
+                </div>
+                <div class="chart-container bottom-chart">
+                    <canvas id="trendChart"></canvas>
+                </div>
+            </section>
+
+            <!-- Right Column: Insights & Budgets -->
+            <section class="panel insights-section">
+                <h2>AI Savings Insights</h2>
+                <div id="insights-list" class="insights-list">
+                    <!-- Dynamic insights -->
+                    <div class="insight-card skeleton"></div>
+                    <div class="insight-card skeleton"></div>
+                </div>
+
+                <h2>Next Month Forecast</h2>
+                <div id="forecast-list" class="forecast-list">
+                    <!-- Dynamic forecast -->
+                </div>
+            </section>
+
+            <!-- Bottom Section: Goals -->
+            <section class="panel goals-section full-width">
+                <div class="section-header">
+                    <h2>Gamified Goals</h2>
+                    <button id="add-goal-btn" class="btn-sm">+ New Goal</button>
+                </div>
+                <div id="goals-container" class="goals-grid">
+                    <!-- Dynamic goals -->
+                </div>
+            </section>
+        </main>
+
+        <!-- Floating Chatbot -->
+        <div class="chatbot-container">
+            <button id="chatbot-toggle" class="chatbot-toggle">💬</button>
+            <div id="chatbot-window" class="chatbot-window hidden">
+                <div class="chat-header">Financial Assistant</div>
+                <div id="chat-messages" class="chat-messages">
+                    <div class="message bot">Hello! Ask me about your spending (e.g. "total spent", "biggest expense").
+                    </div>
+                </div>
+                <div class="chat-input-area">
+                    <input type="text" id="chat-input" placeholder="Ask AI...">
+                    <button id="chat-send">➤</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- New Goal Modal -->
+    <div id="goal-modal" class="modal hidden">
+        <div class="modal-content panel">
+            <h2>Create New Goal</h2>
+            <div class="input-group">
+                <label>Goal Name</label>
+                <input type="text" id="goal-name" placeholder="e.g. Vacation Fund">
+            </div>
+            <div class="input-group">
+                <label>Target Amount (₹)</label>
+                <input type="number" id="goal-target">
+            </div>
+            <div class="modal-actions">
+                <button id="save-goal-btn" class="btn-primary">Save Goal</button>
+                <button id="close-modal-btn" class="btn-secondary">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
